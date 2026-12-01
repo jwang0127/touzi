@@ -1,8 +1,8 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-01T02:24:37.877Z",
-  "newsUpdatedAt": "2026-11-30T11:45:55.178Z",
-  "assetsUpdatedAt": "2026-12-01T02:24:37.877Z",
+  "generatedAt": "2026-12-01T21:22:21.696Z",
+  "newsUpdatedAt": "2026-12-01T21:22:21.696Z",
+  "assetsUpdatedAt": "2026-12-01T21:22:21.696Z",
   "sourceStatus": {
     "state": "REVIEW",
     "errors": [
@@ -19,10 +19,10 @@
     {
       "id": "sh000001",
       "name": "上证指数",
-      "price": 3657.95,
-      "changePercent": -0.45,
+      "price": 3653.22,
+      "changePercent": -0.58,
       "unit": "CNY",
-      "asOf": "2026-12-01T10:25:24+08:00",
+      "asOf": "2026-12-01T16:14:28+08:00",
       "source": "腾讯财经A股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -30,10 +30,10 @@
     {
       "id": "sz399001",
       "name": "深证成指",
-      "price": 11084.46,
-      "changePercent": -0.62,
+      "price": 11001.46,
+      "changePercent": -1.37,
       "unit": "CNY",
-      "asOf": "2026-12-01T10:25:24+08:00",
+      "asOf": "2026-12-01T16:14:15+08:00",
       "source": "腾讯财经A股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -41,10 +41,10 @@
     {
       "id": "hkHSI",
       "name": "恒生指数",
-      "price": 22697.84,
-      "changePercent": -0.89,
+      "price": 22800.89,
+      "changePercent": -0.44,
       "unit": "HKD",
-      "asOf": "2026-12-01T10:10:22+08:00",
+      "asOf": "2026-12-01T18:31:17+08:00",
       "source": "腾讯财经港股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -52,10 +52,10 @@
     {
       "id": "hkHSCEI",
       "name": "恒生国企指数",
-      "price": 7642.59,
-      "changePercent": -0.86,
+      "price": 7676.59,
+      "changePercent": -0.42,
       "unit": "HKD",
-      "asOf": "2026-12-01T10:10:22+08:00",
+      "asOf": "2026-12-01T16:08:40+08:00",
       "source": "腾讯财经港股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -63,10 +63,10 @@
     {
       "id": "usDJI",
       "name": "道琼斯",
-      "price": 50823.73,
-      "changePercent": 0.1,
+      "price": 50935.33,
+      "changePercent": 0.22,
       "unit": "USD",
-      "asOf": "2026-11-30T16:43:07-04:00",
+      "asOf": "2026-12-01T16:20:01-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -74,10 +74,10 @@
     {
       "id": "usIXIC",
       "name": "纳斯达克",
-      "price": 24479.21,
-      "changePercent": 1.45,
+      "price": 24800.05,
+      "changePercent": 1.31,
       "unit": "USD",
-      "asOf": "2026-11-30T17:15:59-04:00",
+      "asOf": "2026-12-01T16:23:30-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -85,10 +85,10 @@
     {
       "id": "usINX",
       "name": "标普500",
-      "price": 7344.73,
-      "changePercent": 0.65,
+      "price": 7404.2,
+      "changePercent": 0.81,
       "unit": "USD",
-      "asOf": "2026-11-30T16:41:30-04:00",
+      "asOf": "2026-12-01T16:20:01-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -96,10 +96,10 @@
     {
       "id": "hf_GC",
       "name": "纽约黄金",
-      "price": 3628.31,
-      "changePercent": -1.02,
+      "price": 3629.03,
+      "changePercent": -1,
       "unit": "USD",
-      "asOf": "2026-12-01T10:25:03-04:00",
+      "asOf": "2026-12-02T05:23:04-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -107,10 +107,10 @@
     {
       "id": "hf_CL",
       "name": "纽约原油",
-      "price": 82.89,
-      "changePercent": 0.59,
+      "price": 86.33,
+      "changePercent": 4.76,
       "unit": "USD",
-      "asOf": "2026-12-01T10:25:04-04:00",
+      "asOf": "2026-12-02T05:22:53-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -118,10 +118,10 @@
     {
       "id": "hf_HG",
       "name": "纽约铜",
-      "price": 556.64,
-      "changePercent": 0.38,
+      "price": 559.19,
+      "changePercent": 0.84,
       "unit": "USD",
-      "asOf": "2026-12-01T10:25:03-04:00",
+      "asOf": "2026-12-02T05:22:52-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -129,16 +129,143 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 60239,
-      "changePercent": 0.4358968435455814,
+      "price": 60267,
+      "changePercent": 2.7672449077494705,
       "unit": "USD",
-      "asOf": "2026-12-01T02:24:36.000Z",
+      "asOf": "2026-12-01T21:22:59.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "780ca3e04718c624",
+      "category": "数字资产",
+      "title": "Malaysia First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault – IslamicFinance . de",
+      "url": "https://islamicfinance.de/news-item/malaysias-first-spot-bitcoin-etf-lists-wednesday-with-shariah-certification-and-a-bitgo-vault/",
+      "source": "islamicfinance.de",
+      "publishedAt": "2026-12-01T20:30:00Z",
+      "fetchedAt": "2026-12-01T21:22:21.696Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "比特币",
+        "加密货币"
+      ],
+      "industries": [
+        "数字资产"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "relatedCodes": [],
+      "impact": "待观察",
+      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://islamicfinance.de/news-item/malaysias-first-spot-bitcoin-etf-lists-wednesday-with-shariah-certification-and-a-bitgo-vault/"
+    },
+    {
+      "id": "058510a4e88663ae",
+      "category": "能源与航运",
+      "title": "El boom de Vaca Muerta exige trabajadores : cómo se prepara Pan American Energy",
+      "url": "https://www.cadena3.com/noticia/sociedad/el-boom-de-vaca-muerta-exige-trabajadores-como-se-prepara-pan-american-energy_618381",
+      "source": "cadena3.com",
+      "publishedAt": "2026-12-01T20:30:00Z",
+      "fetchedAt": "2026-12-01T21:22:21.696Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "Argentina"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.cadena3.com/noticia/sociedad/el-boom-de-vaca-muerta-exige-trabajadores-como-se-prepara-pan-american-energy_618381"
+    },
+    {
+      "id": "2f2f15edf619b7c5",
+      "category": "金属与资源",
+      "title": "Copper Coin Ballet Company The Nutcracker returns to UIS Performing Arts Center | Marketplace",
+      "url": "https://www.newschannel20.com/features/marketplace/copper-coin-ballet-company-s-the-nutcracker-returns-to-uis-performing-arts-center/article_3d7c2cb6-5f3a-4951-bc50-c6cf2dac49ab.html",
+      "source": "newschannel20.com",
+      "publishedAt": "2026-12-01T20:30:00Z",
+      "fetchedAt": "2026-12-01T21:22:21.696Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.newschannel20.com/features/marketplace/copper-coin-ballet-company-s-the-nutcracker-returns-to-uis-performing-arts-center/article_3d7c2cb6-5f3a-4951-bc50-c6cf2dac49ab.html"
+    },
+    {
+      "id": "36e5656416f60842",
+      "category": "金属与资源",
+      "title": "Mesothelioma Hope Honored With Four Digital Health Awards , Including Two Gold Awards",
+      "url": "http://www.newjerseytelegraph.com/news/279477806/mesothelioma-hope-honored-with-four-digital-health-awards-including-two-gold-awards",
+      "source": "newjerseytelegraph.com",
+      "publishedAt": "2026-12-01T20:30:00Z",
+      "fetchedAt": "2026-12-01T21:22:21.696Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "http://www.newjerseytelegraph.com/news/279477806/mesothelioma-hope-honored-with-four-digital-health-awards-including-two-gold-awards"
+    },
     {
       "id": "54f57279b845336b",
       "category": "数字资产",
@@ -1493,133 +1620,6 @@
       "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://www.newindianexpress.com/business/2026/Nov/25/us-ready-to-slap-tariffs-on-india-china-eu-and-others-over-subsidized-production"
-    },
-    {
-      "id": "d19e3c6941158a3a",
-      "category": "全球与地区",
-      "title": "US Tariffs on India : Why Is Donald Trump Planning Fresh Import Duties on 16 Economies , and How Will They Affect India ?",
-      "url": "https://www.jagranjosh.com/general-knowledge/us-tariffs-on-india-why-is-donald-trump-planning-fresh-import-duties-on-16-economies-and-how-will-they-affect-india-1820014113-1",
-      "source": "jagranjosh.com",
-      "publishedAt": "2026-11-25T04:15:00Z",
-      "fetchedAt": "2026-11-25T04:55:11.092Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "国际局势",
-        "地区动态"
-      ],
-      "industries": [
-        "能源",
-        "航运",
-        "军工"
-      ],
-      "regions": [
-        "India"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.jagranjosh.com/general-knowledge/us-tariffs-on-india-why-is-donald-trump-planning-fresh-import-duties-on-16-economies-and-how-will-they-affect-india-1820014113-1"
-    },
-    {
-      "id": "36b85c0c97ef757d",
-      "category": "能源与航运",
-      "title": "B100 Cheaper Than Gasoil in ARA , but Owners Cant Get the Approval to Lift It : KPI OceanConnect Ship & Bunker",
-      "url": "https://shipandbunker.com/news/world/265473-b100-cheaper-than-gasoil-in-ara-but-owners-cant-get-the-approval-to-lift-it-kpi-oceanconnect",
-      "source": "shipandbunker.com",
-      "publishedAt": "2026-11-25T04:15:00Z",
-      "fetchedAt": "2026-11-25T04:55:11.092Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "Singapore"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "偏正面",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://shipandbunker.com/news/world/265473-b100-cheaper-than-gasoil-in-ara-but-owners-cant-get-the-approval-to-lift-it-kpi-oceanconnect"
-    },
-    {
-      "id": "4aeb05a79b0813c4",
-      "category": "能源与航运",
-      "title": "IEA Declares First Oil Supply Surplus Since Iran War Began , Sending Crude Prices Down Nearly 4 %",
-      "url": "https://www.foreignpolicyjournal.com/2026/11/23/iea-declares-first-oil-supply-surplus-since-iran-war-began-sending-crude-prices-down-nearly-4/",
-      "source": "foreignpolicyjournal.com",
-      "publishedAt": "2026-11-24T00:30:00Z",
-      "fetchedAt": "2026-11-24T00:58:24.779Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "Israel"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.foreignpolicyjournal.com/2026/11/23/iea-declares-first-oil-supply-surplus-since-iran-war-began-sending-crude-prices-down-nearly-4/"
-    },
-    {
-      "id": "b6933c5a165d1ae9",
-      "category": "A股与政策",
-      "title": "涨疯了 科技暴涨 黄金拉升 A股跟不跟 ？- CFi . CN 中财网",
-      "url": "http://www.cfi.net.cn/p20261124000058.html",
-      "source": "cfi.net.cn",
-      "publishedAt": "2026-11-24T00:30:00Z",
-      "fetchedAt": "2026-11-24T00:58:24.779Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "A股",
-        "港股",
-        "政策"
-      ],
-      "industries": [
-        "A股",
-        "港股",
-        "中国经济"
-      ],
-      "regions": [
-        "China"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "可能改变市场风险偏好、资金成本或相关行业政策预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "http://www.cfi.net.cn/p20261124000058.html"
     }
   ]
 }
