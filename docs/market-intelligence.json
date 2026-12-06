@@ -1,11 +1,13 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-05T20:37:46.328Z",
+  "generatedAt": "2026-12-06T02:23:30.288Z",
   "newsUpdatedAt": "2026-12-05T20:37:46.328Z",
-  "assetsUpdatedAt": "2026-12-05T20:37:46.328Z",
+  "assetsUpdatedAt": "2026-12-06T02:23:30.288Z",
   "sourceStatus": {
-    "state": "PASS",
-    "errors": [],
+    "state": "REVIEW",
+    "errors": [
+      "GDELT：HTTP 429"
+    ],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
       "腾讯财经全球行情",
@@ -127,10 +129,10 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 43244,
-      "changePercent": -11.296958582643505,
+      "price": 43557,
+      "changePercent": -1.585694031122307,
       "unit": "USD",
-      "asOf": "2026-12-05T20:37:31.000Z",
+      "asOf": "2026-12-06T02:23:04.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
