@@ -1,8 +1,8 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-06T20:38:43.487Z",
-  "newsUpdatedAt": "2026-12-05T20:37:46.328Z",
-  "assetsUpdatedAt": "2026-12-06T20:38:43.487Z",
+  "generatedAt": "2026-12-07T02:37:15.746Z",
+  "newsUpdatedAt": "2026-12-07T02:37:15.746Z",
+  "assetsUpdatedAt": "2026-12-07T02:37:15.746Z",
   "sourceStatus": {
     "state": "REVIEW",
     "errors": [
@@ -19,10 +19,10 @@
     {
       "id": "sh000001",
       "name": "上证指数",
-      "price": 3618.69,
-      "changePercent": -1.24,
+      "price": 3609.81,
+      "changePercent": -0.25,
       "unit": "CNY",
-      "asOf": "2026-12-04T16:14:27+08:00",
+      "asOf": "2026-12-07T10:38:15+08:00",
       "source": "腾讯财经A股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -30,10 +30,10 @@
     {
       "id": "sz399001",
       "name": "深证成指",
-      "price": 10701.06,
-      "changePercent": -3.03,
+      "price": 10649.96,
+      "changePercent": -0.48,
       "unit": "CNY",
-      "asOf": "2026-12-04T16:14:15+08:00",
+      "asOf": "2026-12-07T10:38:12+08:00",
       "source": "腾讯财经A股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -41,10 +41,10 @@
     {
       "id": "hkHSI",
       "name": "恒生指数",
-      "price": 22272.52,
-      "changePercent": -1.17,
+      "price": 22275.54,
+      "changePercent": 0.01,
       "unit": "HKD",
-      "asOf": "2026-12-04T18:31:13+08:00",
+      "asOf": "2026-12-07T10:23:12+08:00",
       "source": "腾讯财经港股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -52,10 +52,10 @@
     {
       "id": "hkHSCEI",
       "name": "恒生国企指数",
-      "price": 7459.12,
-      "changePercent": -0.97,
+      "price": 7466.54,
+      "changePercent": 0.1,
       "unit": "HKD",
-      "asOf": "2026-12-04T16:08:34+08:00",
+      "asOf": "2026-12-07T10:23:12+08:00",
       "source": "腾讯财经港股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -96,10 +96,10 @@
     {
       "id": "hf_GC",
       "name": "纽约黄金",
-      "price": 3820.24,
-      "changePercent": 1.31,
+      "price": 3793.36,
+      "changePercent": 0.27,
       "unit": "USD",
-      "asOf": "2026-12-05T05:59:58-04:00",
+      "asOf": "2026-12-07T10:38:07-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -107,10 +107,10 @@
     {
       "id": "hf_CL",
       "name": "纽约原油",
-      "price": 82.96,
-      "changePercent": -1.66,
+      "price": 84.22,
+      "changePercent": 1.28,
       "unit": "USD",
-      "asOf": "2026-12-05T05:59:58-04:00",
+      "asOf": "2026-12-07T10:37:38-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -118,10 +118,10 @@
     {
       "id": "hf_HG",
       "name": "纽约铜",
-      "price": 567.87,
-      "changePercent": -0.3,
+      "price": 559.87,
+      "changePercent": -1,
       "unit": "USD",
-      "asOf": "2026-12-05T05:59:55-04:00",
+      "asOf": "2026-12-07T10:38:08-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -129,16 +129,208 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 46789,
-      "changePercent": 8.187397986194982,
+      "price": 46967,
+      "changePercent": 7.428981096374378,
       "unit": "USD",
-      "asOf": "2026-12-06T20:39:05.000Z",
+      "asOf": "2026-12-07T02:37:17.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "a507569b0368db6b",
+      "category": "数字资产",
+      "title": "Bitcoin rebounds after testing $40K",
+      "url": "https://seekingalpha.com/news/4679782-bitcoin-rebounds-after-testing-40k",
+      "source": "seekingalpha.com",
+      "publishedAt": "2026-12-06T16:00:00Z",
+      "fetchedAt": "2026-12-07T02:37:15.746Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "比特币",
+        "加密货币"
+      ],
+      "industries": [
+        "数字资产"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [],
+      "impact": "待观察",
+      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://seekingalpha.com/news/4679782-bitcoin-rebounds-after-testing-40k"
+    },
+    {
+      "id": "e4e317807aa2c2f9",
+      "category": "A股与政策",
+      "title": "A股周末大信号 ！ 600亿元回购增持 、 8000亿元ETF ， 国家队 在内资金 ， 正以更大力度入市 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612063948579785.html",
+      "source": "finance.eastmoney.com",
+      "publishedAt": "2026-12-06T16:00:00Z",
+      "fetchedAt": "2026-12-07T02:37:15.746Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "A股",
+        "港股",
+        "政策"
+      ],
+      "industries": [
+        "A股",
+        "港股",
+        "中国经济"
+      ],
+      "regions": [
+        "China"
+      ],
+      "relatedCodes": [
+        "300059"
+      ],
+      "impact": "偏正面",
+      "whyItMatters": "可能改变市场风险偏好、资金成本或相关行业政策预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://finance.eastmoney.com/a/202612063948579785.html"
+    },
+    {
+      "id": "6fe62e87a90dc54e",
+      "category": "能源与航运",
+      "title": "Environmental advocates sue over oil and gas drilling in Ohio only national forest",
+      "url": "https://www.wtol.com/article/news/local/ohio/advocates-fight-federal-plan-fracking-ohio-wayne-national-forest/530-975c806d-4ad4-4474-8e9b-da8913cc8a0c",
+      "source": "wtol.com",
+      "publishedAt": "2026-12-06T16:00:00Z",
+      "fetchedAt": "2026-12-07T02:37:15.746Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.wtol.com/article/news/local/ohio/advocates-fight-federal-plan-fracking-ohio-wayne-national-forest/530-975c806d-4ad4-4474-8e9b-da8913cc8a0c"
+    },
+    {
+      "id": "b8d9de7c0d19119f",
+      "category": "能源与航运",
+      "title": "ðŸŽ¥U . S . forces destroy another Iranian sea drone in Straight of Hormuz",
+      "url": "https://hayspost.com/posts/8ccd3727-a6ce-4199-ad37-9f18f7c73fbe",
+      "source": "hayspost.com",
+      "publishedAt": "2026-12-06T16:00:00Z",
+      "fetchedAt": "2026-12-07T02:37:15.746Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502",
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://hayspost.com/posts/8ccd3727-a6ce-4199-ad37-9f18f7c73fbe"
+    },
+    {
+      "id": "d4e056fd379b10fc",
+      "category": "能源与航运",
+      "title": "State highlights HEAP energy assistance program",
+      "url": "https://www.pressrepublican.com/news/state-highlights-heap-energy-assistance-program/article_b704712a-4cdb-46e7-8f4d-1f3849312da4.html",
+      "source": "pressrepublican.com",
+      "publishedAt": "2026-12-06T16:00:00Z",
+      "fetchedAt": "2026-12-07T02:37:15.746Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.pressrepublican.com/news/state-highlights-heap-energy-assistance-program/article_b704712a-4cdb-46e7-8f4d-1f3849312da4.html"
+    },
+    {
+      "id": "3816e2dbcff829cf",
+      "category": "金属与资源",
+      "title": "Huge car bomb was used in Pakistan gold mine attack , officals say",
+      "url": "http://www.jpost.com/international/article-917298",
+      "source": "jpost.com",
+      "publishedAt": "2026-12-06T16:00:00Z",
+      "fetchedAt": "2026-12-07T02:37:15.746Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Israel"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "http://www.jpost.com/international/article-917298"
+    },
     {
       "id": "c24ae379eb44cfbb",
       "category": "全球与地区",
@@ -1410,208 +1602,6 @@
       "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://www.kcra.com/article/trump-administration-new-tariffs-china-japan-trade-partners/74540001"
-    },
-    {
-      "id": "a4e7595fb9ed55de",
-      "category": "金属与资源",
-      "title": "Lion One Drills 2 . 0 m of 44 . 39 g / t Gold in Zone 500",
-      "url": "https://www.timminspress.com/press-releases/globe-newswire/lion-one-drills-2-0-m-of-44-39-g-t-gold-in-zone-500/",
-      "source": "timminspress.com",
-      "publishedAt": "2026-11-25T14:15:00Z",
-      "fetchedAt": "2026-11-26T00:28:45.949Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "Canada"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.timminspress.com/press-releases/globe-newswire/lion-one-drills-2-0-m-of-44-39-g-t-gold-in-zone-500/"
-    },
-    {
-      "id": "ed1d3748cab2b65f",
-      "category": "金属与资源",
-      "title": "6 dead , 20 believed trapped after flood hits an unauthorized gold mine in Indonesia",
-      "url": "https://www.gulfcoastnewsnow.com/article/deadly-flood-indonesian-unauthorized-gold-mine/74530391",
-      "source": "gulfcoastnewsnow.com",
-      "publishedAt": "2026-11-25T14:15:00Z",
-      "fetchedAt": "2026-11-26T00:28:45.949Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.gulfcoastnewsnow.com/article/deadly-flood-indonesian-unauthorized-gold-mine/74530391"
-    },
-    {
-      "id": "ecc49ab8044828ad",
-      "category": "金属与资源",
-      "title": "Anleger befürchten Schlimmstes : Gold und Silber unter Druck : Droht jetzt auch Kupfer der nächste Preissturz ?",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70227764-anleger-befuerchten-schlimmstes-gold-und-silber-unter-druck-droht-jetzt-auch-kupfer-der-naechste-preissturz-049.htm",
-      "source": "finanznachrichten.de",
-      "publishedAt": "2026-11-25T14:15:00Z",
-      "fetchedAt": "2026-11-26T00:28:45.949Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "Germany"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.finanznachrichten.de/nachrichten-2026-11/70227764-anleger-befuerchten-schlimmstes-gold-und-silber-unter-druck-droht-jetzt-auch-kupfer-der-naechste-preissturz-049.htm"
-    },
-    {
-      "id": "c7fb26149c4571a5",
-      "category": "能源与航运",
-      "title": "Horrified Swinney says 26 % energy price hike is complete failure of Labour",
-      "url": "https://www.tivysideadvertiser.co.uk/news/national/26761556.horrified-swinney-says-26-energy-price-hike-complete-failure-labour/",
-      "source": "tivysideadvertiser.co.uk",
-      "publishedAt": "2026-11-25T14:15:00Z",
-      "fetchedAt": "2026-11-26T00:28:45.949Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "United Kingdom"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502",
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.tivysideadvertiser.co.uk/news/national/26761556.horrified-swinney-says-26-energy-price-hike-complete-failure-labour/"
-    },
-    {
-      "id": "455bdbd099facf8d",
-      "category": "金属与资源",
-      "title": "US father drowns while saving children at Tallebudgera on Gold Coast",
-      "url": "https://www.theage.com.au/national/queensland/us-dad-drowns-saving-children-at-popular-gold-coast-swimming-spot-20261125-p61h7b.html",
-      "source": "theage.com.au",
-      "publishedAt": "2026-11-25T04:15:00Z",
-      "fetchedAt": "2026-11-25T04:55:11.092Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "Australia"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.theage.com.au/national/queensland/us-dad-drowns-saving-children-at-popular-gold-coast-swimming-spot-20261125-p61h7b.html"
-    },
-    {
-      "id": "5703c80aa48bf05b",
-      "category": "能源与航运",
-      "title": "Ford F - 150 5 . 0L V8 Owner Finds Metal in His First Oil Change , Why Break - In Debris Is Usually Normal and When to Worry",
-      "url": "https://www.torquenews.com/1083/ford-f-150-50l-v8-owner-finds-metal-his-first-oil-change-why-break-debris-usually-normal-and",
-      "source": "torquenews.com",
-      "publishedAt": "2026-11-25T04:15:00Z",
-      "fetchedAt": "2026-11-25T04:55:11.092Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.torquenews.com/1083/ford-f-150-50l-v8-owner-finds-metal-his-first-oil-change-why-break-debris-usually-normal-and"
     }
   ]
 }
