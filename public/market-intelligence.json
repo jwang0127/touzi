@@ -1,11 +1,13 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-08T15:36:23.430Z",
-  "newsUpdatedAt": "2026-12-08T15:36:23.430Z",
-  "assetsUpdatedAt": "2026-12-08T15:36:23.430Z",
+  "generatedAt": "2026-12-09T01:54:15.569Z",
+  "newsUpdatedAt": "2026-12-09T01:54:15.569Z",
+  "assetsUpdatedAt": "2026-12-09T01:54:15.569Z",
   "sourceStatus": {
-    "state": "PASS",
-    "errors": [],
+    "state": "REVIEW",
+    "errors": [
+      "GDELT：fetch failed"
+    ],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
       "腾讯财经全球行情",
@@ -17,10 +19,10 @@
     {
       "id": "sh000001",
       "name": "上证指数",
-      "price": 3639.59,
-      "changePercent": 1.08,
+      "price": 3626.56,
+      "changePercent": -0.36,
       "unit": "CNY",
-      "asOf": "2026-12-08T16:14:27+08:00",
+      "asOf": "2026-12-09T09:55:18+08:00",
       "source": "腾讯财经A股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -28,10 +30,10 @@
     {
       "id": "sz399001",
       "name": "深证成指",
-      "price": 10768.18,
-      "changePercent": 1.59,
+      "price": 10711.7,
+      "changePercent": -0.52,
       "unit": "CNY",
-      "asOf": "2026-12-08T16:14:30+08:00",
+      "asOf": "2026-12-09T09:55:15+08:00",
       "source": "腾讯财经A股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -39,10 +41,10 @@
     {
       "id": "hkHSI",
       "name": "恒生指数",
-      "price": 22552.78,
-      "changePercent": 0.9,
+      "price": 22376.12,
+      "changePercent": -0.78,
       "unit": "HKD",
-      "asOf": "2026-12-08T18:31:11+08:00",
+      "asOf": "2026-12-09T09:40:18+08:00",
       "source": "腾讯财经港股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -50,10 +52,10 @@
     {
       "id": "hkHSCEI",
       "name": "恒生国企指数",
-      "price": 7552.32,
-      "changePercent": 0.76,
+      "price": 7493.72,
+      "changePercent": -0.78,
       "unit": "HKD",
-      "asOf": "2026-12-08T16:08:34+08:00",
+      "asOf": "2026-12-09T09:40:18+08:00",
       "source": "腾讯财经港股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -61,10 +63,10 @@
     {
       "id": "usDJI",
       "name": "道琼斯",
-      "price": 50436.96,
-      "changePercent": 0.03,
+      "price": 50738.8,
+      "changePercent": 0.63,
       "unit": "USD",
-      "asOf": "2026-12-08T10:37:00-04:00",
+      "asOf": "2026-12-08T16:30:37-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -72,10 +74,10 @@
     {
       "id": "usIXIC",
       "name": "纳斯达克",
-      "price": 23874.63,
-      "changePercent": 0.2,
+      "price": 24026.1,
+      "changePercent": 0.84,
       "unit": "USD",
-      "asOf": "2026-12-08T10:37:00-04:00",
+      "asOf": "2026-12-08T17:15:59-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -83,10 +85,10 @@
     {
       "id": "usINX",
       "name": "标普500",
-      "price": 7227.73,
-      "changePercent": 0.07,
+      "price": 7257.08,
+      "changePercent": 0.48,
       "unit": "USD",
-      "asOf": "2026-12-08T10:37:00-04:00",
+      "asOf": "2026-12-08T16:27:48-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -94,10 +96,10 @@
     {
       "id": "hf_GC",
       "name": "纽约黄金",
-      "price": 3794.91,
-      "changePercent": 0.27,
+      "price": 3764.09,
+      "changePercent": -0.87,
       "unit": "USD",
-      "asOf": "2026-12-08T23:37:06-04:00",
+      "asOf": "2026-12-09T09:55:01-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -105,10 +107,10 @@
     {
       "id": "hf_CL",
       "name": "纽约原油",
-      "price": 81.59,
-      "changePercent": 0,
+      "price": 82.33,
+      "changePercent": 0.05,
       "unit": "USD",
-      "asOf": "2026-12-08T23:37:04-04:00",
+      "asOf": "2026-12-09T09:55:01-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -116,10 +118,10 @@
     {
       "id": "hf_HG",
       "name": "纽约铜",
-      "price": 556.87,
-      "changePercent": 0.4,
+      "price": 557.53,
+      "changePercent": -0.09,
       "unit": "USD",
-      "asOf": "2026-12-08T23:37:04-04:00",
+      "asOf": "2026-12-09T09:55:00-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -127,16 +129,187 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 46716,
-      "changePercent": -1.764596026378472,
+      "price": 47715,
+      "changePercent": 1.853212822259865,
       "unit": "USD",
-      "asOf": "2026-12-08T15:35:47.000Z",
+      "asOf": "2026-12-09T01:54:35.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "cd7c6fca754cbeea",
+      "category": "能源与航运",
+      "title": "India allows refiners to use China , Hong Kong vessels to import oil , gas",
+      "url": "https://www.thehindubusinessline.com/economy/india-allows-refiners-to-use-china-hong-kong-vessels-to-import-oil-gas/article71792075.ece",
+      "source": "thehindubusinessline.com",
+      "publishedAt": "2026-12-08T17:15:00Z",
+      "fetchedAt": "2026-12-09T01:54:15.569Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "India"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.thehindubusinessline.com/economy/india-allows-refiners-to-use-china-hong-kong-vessels-to-import-oil-gas/article71792075.ece"
+    },
+    {
+      "id": "c72d21cd7f058b2d",
+      "category": "金属与资源",
+      "title": "The world is facing a critical shortage of metals these rock - eating microbes could help",
+      "url": "https://www.nature.com/articles/d41586-026-03961-9",
+      "source": "nature.com",
+      "publishedAt": "2026-12-08T17:15:00Z",
+      "fetchedAt": "2026-12-09T01:54:15.569Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.nature.com/articles/d41586-026-03961-9"
+    },
+    {
+      "id": "fc523f816eb31824",
+      "category": "金属与资源",
+      "title": "India eye team gold medal sweep at World Archery Para Series in Dubai",
+      "url": "https://ianslive.in/india-eye-team-gold-medal-sweep-at-world-archery-para-series-in-dubai--20261208214452",
+      "source": "ianslive.in",
+      "publishedAt": "2026-12-08T17:15:00Z",
+      "fetchedAt": "2026-12-09T01:54:15.569Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "India"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502",
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://ianslive.in/india-eye-team-gold-medal-sweep-at-world-archery-para-series-in-dubai--20261208214452"
+    },
+    {
+      "id": "cb23156e07ab4a19",
+      "category": "金属与资源",
+      "title": "Glencore anchors copper growth in $13 . 5 billion Argentina bet",
+      "url": "https://www.mining.com/glencore-anchors-copper-growth-in-13-5-billion-argentina-bet/",
+      "source": "mining.com",
+      "publishedAt": "2026-12-08T17:15:00Z",
+      "fetchedAt": "2026-12-09T01:54:15.569Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "偏正面",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.mining.com/glencore-anchors-copper-growth-in-13-5-billion-argentina-bet/"
+    },
+    {
+      "id": "d648966b2fd52a82",
+      "category": "金属与资源",
+      "title": "Dr Samia to officially open Nyanzaga Gold Mine operations in Jan 2027",
+      "url": "https://dailynews.co.tz/dr-samia-to-officially-open-nyanzaga-gold-mine-operations-in-jan-2027/",
+      "source": "dailynews.co.tz",
+      "publishedAt": "2026-12-08T17:15:00Z",
+      "fetchedAt": "2026-12-09T01:54:15.569Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Tanzania"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://dailynews.co.tz/dr-samia-to-officially-open-nyanzaga-gold-mine-operations-in-jan-2027/"
+    },
     {
       "id": "588d003feebf20af",
       "category": "能源与航运",
@@ -1466,161 +1639,6 @@
       "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://www.hellenicshippingnews.com/jan-de-nul-launches-dredging-vessel-tailor-made-for-small-harbours-and-marinas/"
-    },
-    {
-      "id": "98d72906929f7c09",
-      "category": "金属与资源",
-      "title": "Twelfth teen charged over alleged group bashing at Gold Coast schoolies",
-      "url": "https://cedarnews.net/newstasks/1202483/twelfth-teen-charged-alleged-group-bashing-gold/",
-      "source": "cedarnews.net",
-      "publishedAt": "2026-11-27T06:30:00Z",
-      "fetchedAt": "2026-11-27T12:37:27.679Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "Lebanon"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://cedarnews.net/newstasks/1202483/twelfth-teen-charged-alleged-group-bashing-gold/"
-    },
-    {
-      "id": "0f689740bf367487",
-      "category": "金属与资源",
-      "title": "Kriti Sanon Makes An Androgynous Style Statement With A 24K Gold Vertebral Neckpiece",
-      "url": "https://luxe.outlookindia.com/fashion-beauty/couture/kriti-sanon-makes-an-androgynous-style-statement-with-a-24k-gold-vertebral-neckpiece",
-      "source": "luxe.outlookindia.com",
-      "publishedAt": "2026-11-27T06:30:00Z",
-      "fetchedAt": "2026-11-27T12:37:27.679Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "India"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://luxe.outlookindia.com/fashion-beauty/couture/kriti-sanon-makes-an-androgynous-style-statement-with-a-24k-gold-vertebral-neckpiece"
-    },
-    {
-      "id": "af5941e660c2aae7",
-      "category": "A股与政策",
-      "title": "国常会定调 ！ A股三大指数直线拉升 ， 科创50涨超10 % _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202611273941600338.html",
-      "source": "finance.eastmoney.com",
-      "publishedAt": "2026-11-27T06:30:00Z",
-      "fetchedAt": "2026-11-27T12:37:27.679Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "A股",
-        "港股",
-        "政策"
-      ],
-      "industries": [
-        "A股",
-        "港股",
-        "中国经济"
-      ],
-      "regions": [
-        "China"
-      ],
-      "relatedCodes": [
-        "300059"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "可能改变市场风险偏好、资金成本或相关行业政策预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://finance.eastmoney.com/a/202611273941600338.html"
-    },
-    {
-      "id": "79cc9e60a2db6909",
-      "category": "全球与地区",
-      "title": "Canada Keeps Sanctions on Guatemala Porras",
-      "url": "https://www.riotimesonline.com/guatemala-canada-keeps-porras-sanctions/",
-      "source": "riotimesonline.com",
-      "publishedAt": "2026-11-27T06:30:00Z",
-      "fetchedAt": "2026-11-27T12:37:27.679Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "国际局势",
-        "地区动态"
-      ],
-      "industries": [
-        "能源",
-        "航运",
-        "军工"
-      ],
-      "regions": [
-        "Brazil"
-      ],
-      "relatedCodes": [],
-      "impact": "偏负面",
-      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.riotimesonline.com/guatemala-canada-keeps-porras-sanctions/"
-    },
-    {
-      "id": "ae91653f85d74828",
-      "category": "全球与地区",
-      "title": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment",
-      "url": "http://www.asiabulletin.com/news/279464551/sensex-nifty-open-lower-as-brent-crude-surges-above-96-geopolitical-tensions-weigh-on-market-sentiment",
-      "source": "asiabulletin.com",
-      "publishedAt": "2026-11-27T06:30:00Z",
-      "fetchedAt": "2026-11-27T12:37:27.679Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "国际局势",
-        "地区动态"
-      ],
-      "industries": [
-        "能源",
-        "航运",
-        "军工"
-      ],
-      "regions": [
-        "China"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "http://www.asiabulletin.com/news/279464551/sensex-nifty-open-lower-as-brent-crude-surges-above-96-geopolitical-tensions-weigh-on-market-sentiment"
     }
   ]
 }
