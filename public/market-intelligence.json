@@ -1,8 +1,8 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-17T13:19:41.533Z",
+  "generatedAt": "2026-12-17T19:04:44.364Z",
   "newsUpdatedAt": "2026-12-17T00:14:43.349Z",
-  "assetsUpdatedAt": "2026-12-17T13:19:41.533Z",
+  "assetsUpdatedAt": "2026-12-17T19:04:44.364Z",
   "sourceStatus": {
     "state": "REVIEW",
     "errors": [
@@ -63,10 +63,10 @@
     {
       "id": "usDJI",
       "name": "道琼斯",
-      "price": 47916.42,
-      "changePercent": 0.43,
+      "price": 48813.67,
+      "changePercent": 1.87,
       "unit": "USD",
-      "asOf": "2026-12-16T16:36:46-04:00",
+      "asOf": "2026-12-17T14:05:20-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -74,10 +74,10 @@
     {
       "id": "usIXIC",
       "name": "纳斯达克",
-      "price": 23448.5,
-      "changePercent": 1.48,
+      "price": 24348.04,
+      "changePercent": 3.84,
       "unit": "USD",
-      "asOf": "2026-12-16T17:15:59-04:00",
+      "asOf": "2026-12-17T14:05:20-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -85,10 +85,10 @@
     {
       "id": "usINX",
       "name": "标普500",
-      "price": 6974.08,
-      "changePercent": 1.17,
+      "price": 7172.47,
+      "changePercent": 2.84,
       "unit": "USD",
-      "asOf": "2026-12-16T16:36:38-04:00",
+      "asOf": "2026-12-17T14:05:20-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -96,10 +96,10 @@
     {
       "id": "hf_GC",
       "name": "纽约黄金",
-      "price": 3707.25,
-      "changePercent": 1.88,
+      "price": 3727,
+      "changePercent": 2.42,
       "unit": "USD",
-      "asOf": "2026-12-17T21:20:07-04:00",
+      "asOf": "2026-12-18T03:05:07-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -107,10 +107,10 @@
     {
       "id": "hf_CL",
       "name": "纽约原油",
-      "price": 80.38,
-      "changePercent": 3.13,
+      "price": 80.77,
+      "changePercent": 3.63,
       "unit": "USD",
-      "asOf": "2026-12-17T21:20:06-04:00",
+      "asOf": "2026-12-18T03:05:09-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -118,10 +118,10 @@
     {
       "id": "hf_HG",
       "name": "纽约铜",
-      "price": 548.03,
-      "changePercent": 3.54,
+      "price": 548,
+      "changePercent": 3.53,
       "unit": "USD",
-      "asOf": "2026-12-17T21:20:07-04:00",
+      "asOf": "2026-12-18T03:05:00-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -129,10 +129,10 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 45563,
-      "changePercent": 3.8291935606870444,
+      "price": 46111,
+      "changePercent": 6.250589837519819,
       "unit": "USD",
-      "asOf": "2026-12-17T13:19:45.000Z",
+      "asOf": "2026-12-17T19:04:50.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
