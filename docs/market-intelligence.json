@@ -1,13 +1,11 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-17T19:04:44.364Z",
-  "newsUpdatedAt": "2026-12-17T00:14:43.349Z",
-  "assetsUpdatedAt": "2026-12-17T19:04:44.364Z",
+  "generatedAt": "2026-12-17T22:51:18.801Z",
+  "newsUpdatedAt": "2026-12-17T22:51:18.801Z",
+  "assetsUpdatedAt": "2026-12-17T22:51:18.801Z",
   "sourceStatus": {
-    "state": "REVIEW",
-    "errors": [
-      "GDELT：fetch failed"
-    ],
+    "state": "PASS",
+    "errors": [],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
       "腾讯财经全球行情",
@@ -63,10 +61,10 @@
     {
       "id": "usDJI",
       "name": "道琼斯",
-      "price": 48813.67,
-      "changePercent": 1.87,
+      "price": 48973.79,
+      "changePercent": 2.21,
       "unit": "USD",
-      "asOf": "2026-12-17T14:05:20-04:00",
+      "asOf": "2026-12-17T17:04:58-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -74,10 +72,10 @@
     {
       "id": "usIXIC",
       "name": "纳斯达克",
-      "price": 24348.04,
-      "changePercent": 3.84,
+      "price": 24420.18,
+      "changePercent": 4.14,
       "unit": "USD",
-      "asOf": "2026-12-17T14:05:20-04:00",
+      "asOf": "2026-12-17T17:15:59-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -85,10 +83,10 @@
     {
       "id": "usINX",
       "name": "标普500",
-      "price": 7172.47,
-      "changePercent": 2.84,
+      "price": 7196.6,
+      "changePercent": 3.19,
       "unit": "USD",
-      "asOf": "2026-12-17T14:05:20-04:00",
+      "asOf": "2026-12-17T17:04:54-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -96,10 +94,10 @@
     {
       "id": "hf_GC",
       "name": "纽约黄金",
-      "price": 3727,
-      "changePercent": 2.42,
+      "price": 3716.19,
+      "changePercent": 2.13,
       "unit": "USD",
-      "asOf": "2026-12-18T03:05:07-04:00",
+      "asOf": "2026-12-18T05:59:59-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -107,10 +105,10 @@
     {
       "id": "hf_CL",
       "name": "纽约原油",
-      "price": 80.77,
-      "changePercent": 3.63,
+      "price": 80.7,
+      "changePercent": 3.55,
       "unit": "USD",
-      "asOf": "2026-12-18T03:05:09-04:00",
+      "asOf": "2026-12-18T05:59:59-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -118,10 +116,10 @@
     {
       "id": "hf_HG",
       "name": "纽约铜",
-      "price": 548,
-      "changePercent": 3.53,
+      "price": 548.78,
+      "changePercent": 3.68,
       "unit": "USD",
-      "asOf": "2026-12-18T03:05:00-04:00",
+      "asOf": "2026-12-18T05:59:58-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -129,16 +127,361 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 46111,
-      "changePercent": 6.250589837519819,
+      "price": 45759,
+      "changePercent": 4.355431081485571,
       "unit": "USD",
-      "asOf": "2026-12-17T19:04:50.000Z",
+      "asOf": "2026-12-17T22:51:44.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "c3344d7f460d9282",
+      "category": "科技与产业",
+      "title": "First Hydrogen Secures Interest in RoboticsCo",
+      "url": "https://www.theobserver.ca/press-releases/newsfile/first-hydrogen-secures-interest-in-roboticsco/",
+      "source": "theobserver.ca",
+      "publishedAt": "2026-12-17T10:00:00Z",
+      "fetchedAt": "2026-12-17T22:51:18.801Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "AI",
+        "半导体",
+        "机器人",
+        "创新药"
+      ],
+      "industries": [
+        "科技",
+        "医药"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.theobserver.ca/press-releases/newsfile/first-hydrogen-secures-interest-in-roboticsco/"
+    },
+    {
+      "id": "ce91ca75cfe4c553",
+      "category": "能源与航运",
+      "title": "Ukraine : Attacks on Energy Infrastructure Threaten Essential Services",
+      "url": "http://www.philippinetimes.com/news/279508920/ukraine-attacks-on-energy-infrastructure-threaten-essential-services",
+      "source": "philippinetimes.com",
+      "publishedAt": "2026-12-17T10:00:00Z",
+      "fetchedAt": "2026-12-17T22:51:18.801Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "Philippines"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502",
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "http://www.philippinetimes.com/news/279508920/ukraine-attacks-on-energy-infrastructure-threaten-essential-services"
+    },
+    {
+      "id": "183dc02bbd9329f9",
+      "category": "能源与航运",
+      "title": "रिलायंस , ONGC विदेश , रेप्सोल ने वेनेजुएला के साथ 7 . 5 अरब डॉलर का तेल समझौता किया - reliance ongc videsh repsol sign 7 5 billion oil deal with venezuela",
+      "url": "https://www.punjabkesari.in/business/news/reliance-ongc-videsh-repsol-sign-7-5-billion-oil-deal-with-venezuela-2410128",
+      "source": "punjabkesari.in",
+      "publishedAt": "2026-12-17T10:00:00Z",
+      "fetchedAt": "2026-12-17T22:51:18.801Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "India"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.punjabkesari.in/business/news/reliance-ongc-videsh-repsol-sign-7-5-billion-oil-deal-with-venezuela-2410128"
+    },
+    {
+      "id": "cfe6db686aace4fc",
+      "category": "科技与产业",
+      "title": "Horizon Robotics , Black Sesame say autonomous - driving chips unaffected by new US BIS rules",
+      "url": "https://www.digitimes.com/news/a20261217PD233/chips-horizon-robotics-chipmakers-automakers-production.html",
+      "source": "digitimes.com",
+      "publishedAt": "2026-12-17T10:00:00Z",
+      "fetchedAt": "2026-12-17T22:51:18.801Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "AI",
+        "半导体",
+        "机器人",
+        "创新药"
+      ],
+      "industries": [
+        "科技",
+        "医药"
+      ],
+      "regions": [
+        "China"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.digitimes.com/news/a20261217PD233/chips-horizon-robotics-chipmakers-automakers-production.html"
+    },
+    {
+      "id": "c44caffc8797a421",
+      "category": "金属与资源",
+      "title": "Gold Silver Price : MCX पर 2 हफ्ते के निचले स्तर से सोने - चांदी में उछाल , क्या आगे भी बनी रहेगी तेजी",
+      "url": "https://hindi.moneycontrol.com/news/your-money/gold-and-silver-prices-gold-and-silver-rebound-from-2-week-lows-on-mcx-will-the-upward-trend-continu-2488646.html",
+      "source": "hindi.moneycontrol.com",
+      "publishedAt": "2026-12-17T10:00:00Z",
+      "fetchedAt": "2026-12-17T22:51:18.801Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "India"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://hindi.moneycontrol.com/news/your-money/gold-and-silver-prices-gold-and-silver-rebound-from-2-week-lows-on-mcx-will-the-upward-trend-continu-2488646.html"
+    },
+    {
+      "id": "00164eaf40b61d42",
+      "category": "数字资产",
+      "title": "Former Beijing official sentenced to 11 years in prison for bribery and money laundering involving Bitcoin",
+      "url": "https://www.globaltimes.cn/page/202612/1376434.shtml",
+      "source": "globaltimes.cn",
+      "publishedAt": "2026-12-17T10:00:00Z",
+      "fetchedAt": "2026-12-17T22:51:18.801Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "比特币",
+        "加密货币"
+      ],
+      "industries": [
+        "数字资产"
+      ],
+      "regions": [
+        "China"
+      ],
+      "relatedCodes": [],
+      "impact": "待观察",
+      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.globaltimes.cn/page/202612/1376434.shtml"
+    },
+    {
+      "id": "644683fb7ea312dc",
+      "category": "能源与航运",
+      "title": "TotalEnergies , Exxon et Santos lancent leur projet Papua LNG à 13 milliards deuros",
+      "url": "https://www.abcbourse.com/marches/newsContent/707803",
+      "source": "abcbourse.com",
+      "publishedAt": "2026-12-17T10:00:00Z",
+      "fetchedAt": "2026-12-17T22:51:18.801Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "France"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.abcbourse.com/marches/newsContent/707803"
+    },
+    {
+      "id": "5d92b8e395215409",
+      "category": "能源与航运",
+      "title": "Oil nears US$88 as Gulf tanker attacks spread – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/17/oil-nears-us88-as-gulf-tanker-attacks-spread-2/",
+      "source": "ghanamma.com",
+      "publishedAt": "2026-12-17T10:00:00Z",
+      "fetchedAt": "2026-12-17T22:51:18.801Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "Ghana"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.ghanamma.com/2026/12/17/oil-nears-us88-as-gulf-tanker-attacks-spread-2/"
+    },
+    {
+      "id": "a8238f7290444352",
+      "category": "科技与产业",
+      "title": "Il débarrasse la table en faisant le moonwalk : ce nouveau robot est capable de faire les tâches ménagères avec le style de Michael Jackson",
+      "url": "https://www.tf1info.fr/high-tech/il-debarrasse-la-table-en-faisant-le-moonwalk-ce-nouveau-robot-est-capable-de-faire-les-taches-menageres-avec-le-style-de-michael-jackson-2483125.html",
+      "source": "tf1info.fr",
+      "publishedAt": "2026-12-17T10:00:00Z",
+      "fetchedAt": "2026-12-17T22:51:18.801Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "AI",
+        "半导体",
+        "机器人",
+        "创新药"
+      ],
+      "industries": [
+        "科技",
+        "医药"
+      ],
+      "regions": [],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.tf1info.fr/high-tech/il-debarrasse-la-table-en-faisant-le-moonwalk-ce-nouveau-robot-est-capable-de-faire-les-taches-menageres-avec-le-style-de-michael-jackson-2483125.html"
+    },
+    {
+      "id": "514013a349a8b186",
+      "category": "数字资产",
+      "title": "Le bitcoin se reprend , aidé par la tech à Wall Street",
+      "url": "https://www.abcbourse.com/marches/newsContent/707810",
+      "source": "abcbourse.com",
+      "publishedAt": "2026-12-17T10:00:00Z",
+      "fetchedAt": "2026-12-17T22:51:18.801Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "比特币",
+        "加密货币"
+      ],
+      "industries": [
+        "数字资产"
+      ],
+      "regions": [
+        "France"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.abcbourse.com/marches/newsContent/707810"
+    },
+    {
+      "id": "2a0a2d9409b4a948",
+      "category": "全球与地区",
+      "title": "Energy , geopolitics , and the transatlantic divergence",
+      "url": "https://wattsupwiththat.com/2026/12/16/energy-geopolitics-and-the-transatlantic-divergence/",
+      "source": "wattsupwiththat.com",
+      "publishedAt": "2026-12-17T10:00:00Z",
+      "fetchedAt": "2026-12-17T22:51:18.801Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "国际局势",
+        "地区动态"
+      ],
+      "industries": [
+        "能源",
+        "航运",
+        "军工"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [],
+      "impact": "待观察",
+      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://wattsupwiththat.com/2026/12/16/energy-geopolitics-and-the-transatlantic-divergence/"
+    },
     {
       "id": "7e3615545a20563d",
       "category": "全球与地区",
@@ -1325,354 +1668,6 @@
       "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://www.wallstreet-online.de/nachricht/21757735-2022-bitcoin-droht-massivem-stablecoin-abfluss-debakel"
-    },
-    {
-      "id": "531d939b5c7862f3",
-      "category": "能源与航运",
-      "title": "Oman Business : Oman LNG outlines new growth , expansion plans",
-      "url": "https://www.gdnonline.com:443/Details/1414328/Oman-LNG-outlines-new-growth,-expansion-plans",
-      "source": "gdnonline.com",
-      "publishedAt": "2026-11-30T06:45:00Z",
-      "fetchedAt": "2026-11-30T11:45:55.178Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "偏正面",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.gdnonline.com:443/Details/1414328/Oman-LNG-outlines-new-growth,-expansion-plans"
-    },
-    {
-      "id": "c7fce65a072d30f3",
-      "category": "能源与航运",
-      "title": "Billion - dollar smelter talks reach boiling point",
-      "url": "https://www.muswellbrookchronicle.com.au/story/9400841/billion-dollar-smelter-talks-reach-boiling-point/",
-      "source": "muswellbrookchronicle.com.au",
-      "publishedAt": "2026-11-30T06:45:00Z",
-      "fetchedAt": "2026-11-30T11:45:55.178Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "Australia"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.muswellbrookchronicle.com.au/story/9400841/billion-dollar-smelter-talks-reach-boiling-point/"
-    },
-    {
-      "id": "cf0fcad34fb1399d",
-      "category": "金属与资源",
-      "title": "Silver price Today : हफ्ते के पहले दिन चांदी चढ़ी , जानें आपके शहर में क्या है ताजा भाव",
-      "url": "https://hindi.moneycontrol.com/news/your-money/silver-price-today-on-november-30-chandi-ka-bhav-in-india-latest-silver-rates-in-delhi-mumbai-chennai-kolkata-2476838.html",
-      "source": "hindi.moneycontrol.com",
-      "publishedAt": "2026-11-30T06:45:00Z",
-      "fetchedAt": "2026-11-30T11:45:55.178Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "India"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://hindi.moneycontrol.com/news/your-money/silver-price-today-on-november-30-chandi-ka-bhav-in-india-latest-silver-rates-in-delhi-mumbai-chennai-kolkata-2476838.html"
-    },
-    {
-      "id": "5accadf79b402377",
-      "category": "能源与航运",
-      "title": "Giá dầu hôm nay 29 / 11 : Brent vượt 95 USD / thùng , chờ phán quyết từ OPEC+",
-      "url": "https://dantri.com.vn/kinh-doanh/gia-dau-hom-nay-2911-brent-vuot-95-usdthung-cho-phan-quyet-tu-opec-20261129064910284.htm",
-      "source": "dantri.com.vn",
-      "publishedAt": "2026-11-29T01:45:00Z",
-      "fetchedAt": "2026-11-29T02:11:53.633Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "Vietnam"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://dantri.com.vn/kinh-doanh/gia-dau-hom-nay-2911-brent-vuot-95-usdthung-cho-phan-quyet-tu-opec-20261129064910284.htm"
-    },
-    {
-      "id": "218e263d2fafe55c",
-      "category": "数字资产",
-      "title": "Independent Bitcoin Miners Find 41 Blocks So Far in 2026 as November Sets Monthly High",
-      "url": "https://econotimes.com/Independent-Bitcoin-Miners-Find-41-Blocks-So-Far-in-2026-as-November-Sets-Monthly-High-1781430",
-      "source": "econotimes.com",
-      "publishedAt": "2026-11-29T01:45:00Z",
-      "fetchedAt": "2026-11-29T02:11:53.633Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "比特币",
-        "加密货币"
-      ],
-      "industries": [
-        "数字资产"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://econotimes.com/Independent-Bitcoin-Miners-Find-41-Blocks-So-Far-in-2026-as-November-Sets-Monthly-High-1781430"
-    },
-    {
-      "id": "df9162985992ed93",
-      "category": "金属与资源",
-      "title": "Rio Delivers on SSL Gold Cup 1 / 16 Finals Penultimate Day",
-      "url": "https://www.sail-world.com/news/301915/SSL-Gold-Cup-1-16-Finals-Day-3",
-      "source": "sail-world.com",
-      "publishedAt": "2026-11-29T01:45:00Z",
-      "fetchedAt": "2026-11-29T02:11:53.633Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "Australia"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.sail-world.com/news/301915/SSL-Gold-Cup-1-16-Finals-Day-3"
-    },
-    {
-      "id": "977020a13ad403c6",
-      "category": "A股与政策",
-      "title": "A股忽悠式增持再现 ！ 证监局出手 ， 要求完成增持",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-11-29/doc-inkakcek6801809.shtml",
-      "source": "finance.sina.com.cn",
-      "publishedAt": "2026-11-29T01:45:00Z",
-      "fetchedAt": "2026-11-29T02:11:53.633Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "A股",
-        "港股",
-        "政策"
-      ],
-      "industries": [
-        "A股",
-        "港股",
-        "中国经济"
-      ],
-      "regions": [
-        "China"
-      ],
-      "relatedCodes": [],
-      "impact": "偏正面",
-      "whyItMatters": "可能改变市场风险偏好、资金成本或相关行业政策预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://finance.sina.com.cn/stock/zqgd/2026-11-29/doc-inkakcek6801809.shtml"
-    },
-    {
-      "id": "2cd6a94f4da009b4",
-      "category": "A股与政策",
-      "title": "增量资金来了 ！ A股重要调整 ， 明起实施",
-      "url": "https://finance.sina.com.cn/wm/2026-11-29/doc-inkakceq8828566.shtml",
-      "source": "finance.sina.com.cn",
-      "publishedAt": "2026-11-29T01:45:00Z",
-      "fetchedAt": "2026-11-29T02:11:53.633Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "A股",
-        "港股",
-        "政策"
-      ],
-      "industries": [
-        "A股",
-        "港股",
-        "中国经济"
-      ],
-      "regions": [
-        "China"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "可能改变市场风险偏好、资金成本或相关行业政策预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://finance.sina.com.cn/wm/2026-11-29/doc-inkakceq8828566.shtml"
-    },
-    {
-      "id": "36e4e24f32e16451",
-      "category": "全球与地区",
-      "title": "Republicans rethink tariffs , leaving Dems open to challenge Trump",
-      "url": "https://www.timesleader.com/business/1766711/republicans-rethink-tariffs-leaving-dems-open-to-challenge-trump",
-      "source": "timesleader.com",
-      "publishedAt": "2026-11-29T01:45:00Z",
-      "fetchedAt": "2026-11-29T02:11:53.633Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "国际局势",
-        "地区动态"
-      ],
-      "industries": [
-        "能源",
-        "航运",
-        "军工"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.timesleader.com/business/1766711/republicans-rethink-tariffs-leaving-dems-open-to-challenge-trump"
-    },
-    {
-      "id": "660f754ef3833a34",
-      "category": "金属与资源",
-      "title": "Fortnite Out of Time event will give everyone a Solid Gold skin that even rarer than the Pirate Token",
-      "url": "https://www.gamesradar.com/games/fortnite/fortnite-out-of-time-event-will-give-everyone-a-solid-gold-skin-thats-even-rarer-than-the-pirate-token/",
-      "source": "gamesradar.com",
-      "publishedAt": "2026-11-28T20:30:00Z",
-      "fetchedAt": "2026-11-28T20:59:37.463Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.gamesradar.com/games/fortnite/fortnite-out-of-time-event-will-give-everyone-a-solid-gold-skin-thats-even-rarer-than-the-pirate-token/"
-    },
-    {
-      "id": "7d509003c2850485",
-      "category": "能源与航运",
-      "title": "Russia and Ukraine strike energy infrastructure , as attacks kill 10 - Grenada Chronicle – Daily Grenada And Caribbean News",
-      "url": "https://grenadachronicle.com/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10/",
-      "source": "grenadachronicle.com",
-      "publishedAt": "2026-11-28T20:30:00Z",
-      "fetchedAt": "2026-11-28T20:59:37.463Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502",
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://grenadachronicle.com/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10/"
     }
   ]
 }
