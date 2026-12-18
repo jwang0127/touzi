@@ -1,11 +1,13 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-18T16:19:21.254Z",
-  "newsUpdatedAt": "2026-12-18T16:19:21.254Z",
-  "assetsUpdatedAt": "2026-12-18T16:19:21.254Z",
+  "generatedAt": "2026-12-18T21:12:11.762Z",
+  "newsUpdatedAt": "2026-12-18T21:12:11.762Z",
+  "assetsUpdatedAt": "2026-12-18T21:12:11.762Z",
   "sourceStatus": {
-    "state": "PASS",
-    "errors": [],
+    "state": "REVIEW",
+    "errors": [
+      "GDELT：HTTP 429"
+    ],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
       "腾讯财经全球行情",
@@ -61,10 +63,10 @@
     {
       "id": "usDJI",
       "name": "道琼斯",
-      "price": 49668.2,
-      "changePercent": 1.42,
+      "price": 49574.63,
+      "changePercent": 1.23,
       "unit": "USD",
-      "asOf": "2026-12-18T11:20:00-04:00",
+      "asOf": "2026-12-18T16:13:21-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -72,10 +74,10 @@
     {
       "id": "usIXIC",
       "name": "纳斯达克",
-      "price": 24704.11,
-      "changePercent": 1.16,
+      "price": 24888.18,
+      "changePercent": 1.92,
       "unit": "USD",
-      "asOf": "2026-12-18T11:20:00-04:00",
+      "asOf": "2026-12-18T16:13:00-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -83,10 +85,10 @@
     {
       "id": "usINX",
       "name": "标普500",
-      "price": 7285.45,
-      "changePercent": 1.23,
+      "price": 7301.33,
+      "changePercent": 1.46,
       "unit": "USD",
-      "asOf": "2026-12-18T11:20:00-04:00",
+      "asOf": "2026-12-18T16:13:21-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -94,10 +96,10 @@
     {
       "id": "hf_GC",
       "name": "纽约黄金",
-      "price": 3660.66,
-      "changePercent": -1.98,
+      "price": 3668.76,
+      "changePercent": -1.76,
       "unit": "USD",
-      "asOf": "2026-12-19T00:20:03-04:00",
+      "asOf": "2026-12-19T05:13:00-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -105,10 +107,10 @@
     {
       "id": "hf_CL",
       "name": "纽约原油",
-      "price": 81.15,
-      "changePercent": 0.3,
+      "price": 81.07,
+      "changePercent": 0.2,
       "unit": "USD",
-      "asOf": "2026-12-19T00:20:03-04:00",
+      "asOf": "2026-12-19T05:13:05-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -116,10 +118,10 @@
     {
       "id": "hf_HG",
       "name": "纽约铜",
-      "price": 544.94,
-      "changePercent": -0.58,
+      "price": 545.4,
+      "changePercent": -0.49,
       "unit": "USD",
-      "asOf": "2026-12-19T00:20:02-04:00",
+      "asOf": "2026-12-19T05:13:03-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -127,10 +129,10 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 45201,
-      "changePercent": -0.586515266056149,
+      "price": 45543,
+      "changePercent": -0.9770422671079905,
       "unit": "USD",
-      "asOf": "2026-12-18T16:19:35.000Z",
+      "asOf": "2026-12-18T21:12:34.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
@@ -144,7 +146,7 @@
       "url": "https://www.theobserver.ca/press-releases/newsfile/first-hydrogen-secures-interest-in-roboticsco/",
       "source": "theobserver.ca",
       "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-18T16:19:21.254Z",
+      "fetchedAt": "2026-12-18T21:12:11.762Z",
       "evidence": "FACT",
       "analysisEvidence": "INFERENCE",
       "topics": [
@@ -176,7 +178,7 @@
       "url": "http://www.philippinetimes.com/news/279508920/ukraine-attacks-on-energy-infrastructure-threaten-essential-services",
       "source": "philippinetimes.com",
       "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-18T16:19:21.254Z",
+      "fetchedAt": "2026-12-18T21:12:11.762Z",
       "evidence": "FACT",
       "analysisEvidence": "INFERENCE",
       "topics": [
@@ -211,7 +213,7 @@
       "url": "https://www.punjabkesari.in/business/news/reliance-ongc-videsh-repsol-sign-7-5-billion-oil-deal-with-venezuela-2410128",
       "source": "punjabkesari.in",
       "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-18T16:19:21.254Z",
+      "fetchedAt": "2026-12-18T21:12:11.762Z",
       "evidence": "FACT",
       "analysisEvidence": "INFERENCE",
       "topics": [
@@ -244,7 +246,7 @@
       "url": "https://www.digitimes.com/news/a20261217PD233/chips-horizon-robotics-chipmakers-automakers-production.html",
       "source": "digitimes.com",
       "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-18T16:19:21.254Z",
+      "fetchedAt": "2026-12-18T21:12:11.762Z",
       "evidence": "FACT",
       "analysisEvidence": "INFERENCE",
       "topics": [
@@ -276,7 +278,7 @@
       "url": "https://hindi.moneycontrol.com/news/your-money/gold-and-silver-prices-gold-and-silver-rebound-from-2-week-lows-on-mcx-will-the-upward-trend-continu-2488646.html",
       "source": "hindi.moneycontrol.com",
       "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-18T16:19:21.254Z",
+      "fetchedAt": "2026-12-18T21:12:11.762Z",
       "evidence": "FACT",
       "analysisEvidence": "INFERENCE",
       "topics": [
@@ -310,7 +312,7 @@
       "url": "https://www.globaltimes.cn/page/202612/1376434.shtml",
       "source": "globaltimes.cn",
       "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-18T16:19:21.254Z",
+      "fetchedAt": "2026-12-18T21:12:11.762Z",
       "evidence": "FACT",
       "analysisEvidence": "INFERENCE",
       "topics": [
@@ -336,7 +338,7 @@
       "url": "https://www.abcbourse.com/marches/newsContent/707803",
       "source": "abcbourse.com",
       "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-18T16:19:21.254Z",
+      "fetchedAt": "2026-12-18T21:12:11.762Z",
       "evidence": "FACT",
       "analysisEvidence": "INFERENCE",
       "topics": [
@@ -369,7 +371,7 @@
       "url": "https://www.ghanamma.com/2026/12/17/oil-nears-us88-as-gulf-tanker-attacks-spread-2/",
       "source": "ghanamma.com",
       "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-18T16:19:21.254Z",
+      "fetchedAt": "2026-12-18T21:12:11.762Z",
       "evidence": "FACT",
       "analysisEvidence": "INFERENCE",
       "topics": [
