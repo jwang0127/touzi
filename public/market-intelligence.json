@@ -1,13 +1,11 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-19T06:23:06.595Z",
-  "newsUpdatedAt": "2026-12-19T00:36:59.917Z",
-  "assetsUpdatedAt": "2026-12-19T06:23:06.595Z",
+  "generatedAt": "2026-12-19T13:19:24.921Z",
+  "newsUpdatedAt": "2026-12-19T13:19:24.921Z",
+  "assetsUpdatedAt": "2026-12-19T13:19:24.921Z",
   "sourceStatus": {
-    "state": "REVIEW",
-    "errors": [
-      "GDELT：HTTP 429"
-    ],
+    "state": "PASS",
+    "errors": [],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
       "腾讯财经全球行情",
@@ -129,16 +127,214 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 46885,
-      "changePercent": 4.204890211742025,
+      "price": 47256,
+      "changePercent": 7.522641391051958,
       "unit": "USD",
-      "asOf": "2026-12-19T06:23:08.000Z",
+      "asOf": "2026-12-19T13:18:34.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "018c4d4c7bcfd61a",
+      "category": "金属与资源",
+      "title": "How Sanju Samson helped Kerala sprinter Athul win KIYG gold",
+      "url": "https://www.prokerala.com/news/articles/a1850945.html",
+      "source": "prokerala.com",
+      "publishedAt": "2026-12-19T08:30:00Z",
+      "fetchedAt": "2026-12-19T13:19:24.921Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "India"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.prokerala.com/news/articles/a1850945.html"
+    },
+    {
+      "id": "0472a7c11fc08ef2",
+      "category": "能源与航运",
+      "title": "Eight ways that geothermal energy can make your life better",
+      "url": "https://www.wmdt.com/online_features/travel/eight-ways-that-geothermal-energy-can-make-your-life-better/article_42d5e063-8b4d-5b7e-9907-35807c4cffa5.html",
+      "source": "wmdt.com",
+      "publishedAt": "2026-12-19T08:30:00Z",
+      "fetchedAt": "2026-12-19T13:19:24.921Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.wmdt.com/online_features/travel/eight-ways-that-geothermal-energy-can-make-your-life-better/article_42d5e063-8b4d-5b7e-9907-35807c4cffa5.html"
+    },
+    {
+      "id": "1b65e1b2ad1b89e5",
+      "category": "金属与资源",
+      "title": "Gold : Zinserhöhung im Anmarsch !",
+      "url": "https://www.stock-world.de/gold-zinserhoehung-im-anmarsch/",
+      "source": "stock-world.de",
+      "publishedAt": "2026-12-19T08:30:00Z",
+      "fetchedAt": "2026-12-19T13:19:24.921Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.stock-world.de/gold-zinserhoehung-im-anmarsch/"
+    },
+    {
+      "id": "cbb8b0c2be4a2c87",
+      "category": "金属与资源",
+      "title": "Junge Kaiserin im goldenen Käfig : der zweite „ Sissi - Film - Bocholter Borkener Volksblatt",
+      "url": "https://www.bbv-net.de/dpa-infoline-zvr/junge-kaiserin-im-goldenen-kaefig-der-zweite-sissi-film-w1290111-6000684275/",
+      "source": "bbv-net.de",
+      "publishedAt": "2026-12-19T08:30:00Z",
+      "fetchedAt": "2026-12-19T13:19:24.921Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502",
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.bbv-net.de/dpa-infoline-zvr/junge-kaiserin-im-goldenen-kaefig-der-zweite-sissi-film-w1290111-6000684275/"
+    },
+    {
+      "id": "a209b86d866b06b1",
+      "category": "全球与地区",
+      "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
+      "url": "https://www.thereporterethiopia.com/54105/",
+      "source": "thereporterethiopia.com",
+      "publishedAt": "2026-12-19T08:30:00Z",
+      "fetchedAt": "2026-12-19T13:19:24.921Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "国际局势",
+        "地区动态"
+      ],
+      "industries": [
+        "能源",
+        "航运",
+        "军工"
+      ],
+      "regions": [
+        "Ethiopia"
+      ],
+      "relatedCodes": [],
+      "impact": "待观察",
+      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.thereporterethiopia.com/54105/"
+    },
+    {
+      "id": "146809c58ff96bf0",
+      "category": "能源与航运",
+      "title": "7m households must act now for new £100 energy payment - it not always automatic",
+      "url": "https://www.mirror.co.uk/money/7m-households-must-act-now-37985123",
+      "source": "mirror.co.uk",
+      "publishedAt": "2026-12-19T08:30:00Z",
+      "fetchedAt": "2026-12-19T13:19:24.921Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "United Kingdom"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.mirror.co.uk/money/7m-households-must-act-now-37985123"
+    },
     {
       "id": "c3344d7f460d9282",
       "category": "科技与产业",
@@ -1482,194 +1678,6 @@
       "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud"
-    },
-    {
-      "id": "93ac72b60480243d",
-      "category": "能源与航运",
-      "title": "US F - 16 aircraft downed near Hormuz : What happened and how ?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
-      "source": "aljazeera.com",
-      "publishedAt": "2026-12-05T12:30:00Z",
-      "fetchedAt": "2026-12-05T20:37:46.328Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502",
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
-    },
-    {
-      "id": "780ca3e04718c624",
-      "category": "数字资产",
-      "title": "Malaysia First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault – IslamicFinance . de",
-      "url": "https://islamicfinance.de/news-item/malaysias-first-spot-bitcoin-etf-lists-wednesday-with-shariah-certification-and-a-bitgo-vault/",
-      "source": "islamicfinance.de",
-      "publishedAt": "2026-12-01T20:30:00Z",
-      "fetchedAt": "2026-12-01T21:22:21.696Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "比特币",
-        "加密货币"
-      ],
-      "industries": [
-        "数字资产"
-      ],
-      "regions": [
-        "Germany"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://islamicfinance.de/news-item/malaysias-first-spot-bitcoin-etf-lists-wednesday-with-shariah-certification-and-a-bitgo-vault/"
-    },
-    {
-      "id": "058510a4e88663ae",
-      "category": "能源与航运",
-      "title": "El boom de Vaca Muerta exige trabajadores : cómo se prepara Pan American Energy",
-      "url": "https://www.cadena3.com/noticia/sociedad/el-boom-de-vaca-muerta-exige-trabajadores-como-se-prepara-pan-american-energy_618381",
-      "source": "cadena3.com",
-      "publishedAt": "2026-12-01T20:30:00Z",
-      "fetchedAt": "2026-12-01T21:22:21.696Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "Argentina"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.cadena3.com/noticia/sociedad/el-boom-de-vaca-muerta-exige-trabajadores-como-se-prepara-pan-american-energy_618381"
-    },
-    {
-      "id": "2f2f15edf619b7c5",
-      "category": "金属与资源",
-      "title": "Copper Coin Ballet Company The Nutcracker returns to UIS Performing Arts Center | Marketplace",
-      "url": "https://www.newschannel20.com/features/marketplace/copper-coin-ballet-company-s-the-nutcracker-returns-to-uis-performing-arts-center/article_3d7c2cb6-5f3a-4951-bc50-c6cf2dac49ab.html",
-      "source": "newschannel20.com",
-      "publishedAt": "2026-12-01T20:30:00Z",
-      "fetchedAt": "2026-12-01T21:22:21.696Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.newschannel20.com/features/marketplace/copper-coin-ballet-company-s-the-nutcracker-returns-to-uis-performing-arts-center/article_3d7c2cb6-5f3a-4951-bc50-c6cf2dac49ab.html"
-    },
-    {
-      "id": "36e5656416f60842",
-      "category": "金属与资源",
-      "title": "Mesothelioma Hope Honored With Four Digital Health Awards , Including Two Gold Awards",
-      "url": "http://www.newjerseytelegraph.com/news/279477806/mesothelioma-hope-honored-with-four-digital-health-awards-including-two-gold-awards",
-      "source": "newjerseytelegraph.com",
-      "publishedAt": "2026-12-01T20:30:00Z",
-      "fetchedAt": "2026-12-01T21:22:21.696Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "http://www.newjerseytelegraph.com/news/279477806/mesothelioma-hope-honored-with-four-digital-health-awards-including-two-gold-awards"
-    },
-    {
-      "id": "54f57279b845336b",
-      "category": "数字资产",
-      "title": "Wie 2022 : Bitcoin droht nach massivem Stablecoin - Abfluss ein weiteres Debakel | wallstreetONLINE",
-      "url": "https://www.wallstreet-online.de/nachricht/21757735-2022-bitcoin-droht-massivem-stablecoin-abfluss-debakel",
-      "source": "wallstreet-online.de",
-      "publishedAt": "2026-11-30T06:45:00Z",
-      "fetchedAt": "2026-11-30T11:45:55.178Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "比特币",
-        "加密货币"
-      ],
-      "industries": [
-        "数字资产"
-      ],
-      "regions": [
-        "Germany"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.wallstreet-online.de/nachricht/21757735-2022-bitcoin-droht-massivem-stablecoin-abfluss-debakel"
     }
   ]
 }
