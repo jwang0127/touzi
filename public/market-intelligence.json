@@ -1,8 +1,8 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-19T18:30:28.062Z",
-  "newsUpdatedAt": "2026-12-19T13:19:24.921Z",
-  "assetsUpdatedAt": "2026-12-19T18:30:28.062Z",
+  "generatedAt": "2026-12-19T22:14:55.972Z",
+  "newsUpdatedAt": "2026-12-19T22:14:55.972Z",
+  "assetsUpdatedAt": "2026-12-19T22:14:55.972Z",
   "sourceStatus": {
     "state": "REVIEW",
     "errors": [
@@ -129,10 +129,10 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 46714,
-      "changePercent": 1.8519990123012586,
+      "price": 47043,
+      "changePercent": 2.3940828573921626,
       "unit": "USD",
-      "asOf": "2026-12-19T18:30:34.000Z",
+      "asOf": "2026-12-19T22:15:27.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
@@ -146,7 +146,7 @@
       "url": "https://www.prokerala.com/news/articles/a1850945.html",
       "source": "prokerala.com",
       "publishedAt": "2026-12-19T08:30:00Z",
-      "fetchedAt": "2026-12-19T13:19:24.921Z",
+      "fetchedAt": "2026-12-19T22:14:55.972Z",
       "evidence": "FACT",
       "analysisEvidence": "INFERENCE",
       "topics": [
@@ -180,7 +180,7 @@
       "url": "https://www.wmdt.com/online_features/travel/eight-ways-that-geothermal-energy-can-make-your-life-better/article_42d5e063-8b4d-5b7e-9907-35807c4cffa5.html",
       "source": "wmdt.com",
       "publishedAt": "2026-12-19T08:30:00Z",
-      "fetchedAt": "2026-12-19T13:19:24.921Z",
+      "fetchedAt": "2026-12-19T22:14:55.972Z",
       "evidence": "FACT",
       "analysisEvidence": "INFERENCE",
       "topics": [
@@ -213,7 +213,7 @@
       "url": "https://www.stock-world.de/gold-zinserhoehung-im-anmarsch/",
       "source": "stock-world.de",
       "publishedAt": "2026-12-19T08:30:00Z",
-      "fetchedAt": "2026-12-19T13:19:24.921Z",
+      "fetchedAt": "2026-12-19T22:14:55.972Z",
       "evidence": "FACT",
       "analysisEvidence": "INFERENCE",
       "topics": [
@@ -247,7 +247,7 @@
       "url": "https://www.bbv-net.de/dpa-infoline-zvr/junge-kaiserin-im-goldenen-kaefig-der-zweite-sissi-film-w1290111-6000684275/",
       "source": "bbv-net.de",
       "publishedAt": "2026-12-19T08:30:00Z",
-      "fetchedAt": "2026-12-19T13:19:24.921Z",
+      "fetchedAt": "2026-12-19T22:14:55.972Z",
       "evidence": "FACT",
       "analysisEvidence": "INFERENCE",
       "topics": [
