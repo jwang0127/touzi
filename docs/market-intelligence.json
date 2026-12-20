@@ -1,13 +1,11 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-20T06:30:40.198Z",
-  "newsUpdatedAt": "2026-12-20T01:07:38.886Z",
-  "assetsUpdatedAt": "2026-12-20T06:30:40.198Z",
+  "generatedAt": "2026-12-20T13:28:33.877Z",
+  "newsUpdatedAt": "2026-12-20T13:28:33.877Z",
+  "assetsUpdatedAt": "2026-12-20T13:28:33.877Z",
   "sourceStatus": {
-    "state": "REVIEW",
-    "errors": [
-      "GDELT：fetch failed"
-    ],
+    "state": "PASS",
+    "errors": [],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
       "腾讯财经全球行情",
@@ -129,16 +127,78 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 46655,
-      "changePercent": -0.5953925176876507,
+      "price": 47221,
+      "changePercent": -0.09569073818108068,
       "unit": "USD",
-      "asOf": "2026-12-20T06:30:18.000Z",
+      "asOf": "2026-12-20T13:29:04.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "cd1214f06ba1caa5",
+      "category": "数字资产",
+      "title": "Digitalwährungen im Fokus : Bitcoin & Co . Kursbewegungen am Mittag",
+      "url": "https://www.finanzen.net/nachricht/devisen/digitalwaehrungen-im-fokus-so-bewegen-sich-bitcoin-co-am-sonntagmittag-16126404",
+      "source": "finanzen.net",
+      "publishedAt": "2026-12-20T12:15:00Z",
+      "fetchedAt": "2026-12-20T13:28:33.877Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "比特币",
+        "加密货币"
+      ],
+      "industries": [
+        "数字资产"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "relatedCodes": [],
+      "impact": "待观察",
+      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.finanzen.net/nachricht/devisen/digitalwaehrungen-im-fokus-so-bewegen-sich-bitcoin-co-am-sonntagmittag-16126404"
+    },
+    {
+      "id": "edaa17b501573737",
+      "category": "金属与资源",
+      "title": "Dubai gold prices fall for second straight week , boosting jewellery and bullion sales",
+      "url": "https://www.emirates247.com/business/dubai-gold-prices-fall-for-second-straight-week-boosting-jewellery-and-bullion-sales/8999",
+      "source": "emirates247.com",
+      "publishedAt": "2026-12-20T12:15:00Z",
+      "fetchedAt": "2026-12-20T13:28:33.877Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "United Arab Emirates"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502",
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "偏负面",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.emirates247.com/business/dubai-gold-prices-fall-for-second-straight-week-boosting-jewellery-and-bullion-sales/8999"
+    },
     {
       "id": "018c4d4c7bcfd61a",
       "category": "金属与资源",
@@ -1628,58 +1688,6 @@
       "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://www.vox.com/podcasts/512919/trump-tariffs-furniture-manufacturing-china-america"
-    },
-    {
-      "id": "70a79531370d1401",
-      "category": "数字资产",
-      "title": "Bitcoin fällt auf 42 . 000 Dollar : Knackt die KI den Bitcoin - Code ?",
-      "url": "https://www.diepresse.com/41523382/bitcoin-faellt-auf-42000-dollar-knackt-die-ki-den-bitcoin-code",
-      "source": "diepresse.com",
-      "publishedAt": "2026-12-05T12:30:00Z",
-      "fetchedAt": "2026-12-05T20:37:46.328Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "比特币",
-        "加密货币"
-      ],
-      "industries": [
-        "数字资产"
-      ],
-      "regions": [
-        "Austria"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.diepresse.com/41523382/bitcoin-faellt-auf-42000-dollar-knackt-die-ki-den-bitcoin-code"
-    },
-    {
-      "id": "d88be9516b0cde52",
-      "category": "数字资产",
-      "title": "Man charged in crypto theft in Coinbase fraud",
-      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
-      "source": "cointelegraph.com",
-      "publishedAt": "2026-12-05T12:30:00Z",
-      "fetchedAt": "2026-12-05T20:37:46.328Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "比特币",
-        "加密货币"
-      ],
-      "industries": [
-        "数字资产"
-      ],
-      "regions": [
-        "China"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud"
     }
   ]
 }
