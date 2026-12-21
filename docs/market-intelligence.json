@@ -1,11 +1,13 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-21T09:11:59.675Z",
-  "newsUpdatedAt": "2026-12-21T09:11:59.675Z",
-  "assetsUpdatedAt": "2026-12-21T09:11:59.675Z",
+  "generatedAt": "2026-12-21T19:08:13.758Z",
+  "newsUpdatedAt": "2026-12-21T19:08:13.758Z",
+  "assetsUpdatedAt": "2026-12-21T19:08:13.758Z",
   "sourceStatus": {
-    "state": "PASS",
-    "errors": [],
+    "state": "REVIEW",
+    "errors": [
+      "GDELT：HTTP 429"
+    ],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
       "腾讯财经全球行情",
@@ -42,7 +44,7 @@
       "price": 22214.8,
       "changePercent": 0.95,
       "unit": "HKD",
-      "asOf": "2026-12-21T16:57:03+08:00",
+      "asOf": "2026-12-21T18:31:03+08:00",
       "source": "腾讯财经港股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -61,10 +63,10 @@
     {
       "id": "usDJI",
       "name": "道琼斯",
-      "price": 49574.63,
-      "changePercent": 1.23,
+      "price": 49733.46,
+      "changePercent": 0.32,
       "unit": "USD",
-      "asOf": "2026-12-18T16:40:41-04:00",
+      "asOf": "2026-12-21T14:09:39-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -72,10 +74,10 @@
     {
       "id": "usIXIC",
       "name": "纳斯达克",
-      "price": 24888.18,
-      "changePercent": 1.92,
+      "price": 24951.9,
+      "changePercent": 0.26,
       "unit": "USD",
-      "asOf": "2026-12-18T17:15:59-04:00",
+      "asOf": "2026-12-21T14:09:39-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -83,10 +85,10 @@
     {
       "id": "usINX",
       "name": "标普500",
-      "price": 7301.33,
-      "changePercent": 1.46,
+      "price": 7334.92,
+      "changePercent": 0.46,
       "unit": "USD",
-      "asOf": "2026-12-18T16:40:32-04:00",
+      "asOf": "2026-12-21T14:09:39-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -94,10 +96,10 @@
     {
       "id": "hf_GC",
       "name": "纽约黄金",
-      "price": 3663.2,
-      "changePercent": -0.4,
+      "price": 3635.68,
+      "changePercent": -1.15,
       "unit": "USD",
-      "asOf": "2026-12-21T17:12:36-04:00",
+      "asOf": "2026-12-22T03:09:08-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -105,10 +107,10 @@
     {
       "id": "hf_CL",
       "name": "纽约原油",
-      "price": 80.34,
-      "changePercent": -0.43,
+      "price": 81.62,
+      "changePercent": 1.15,
       "unit": "USD",
-      "asOf": "2026-12-21T17:13:03-04:00",
+      "asOf": "2026-12-22T03:09:10-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -116,10 +118,10 @@
     {
       "id": "hf_HG",
       "name": "纽约铜",
-      "price": 548.16,
-      "changePercent": 0.58,
+      "price": 548.81,
+      "changePercent": 0.7,
       "unit": "USD",
-      "asOf": "2026-12-21T17:13:03-04:00",
+      "asOf": "2026-12-22T03:09:05-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -127,16 +129,263 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 45416,
-      "changePercent": -2.1147083355003837,
+      "price": 44740,
+      "changePercent": -4.47379943813806,
       "unit": "USD",
-      "asOf": "2026-12-21T09:12:09.000Z",
+      "asOf": "2026-12-21T19:09:41.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "6a937e0c755a68e9",
+      "category": "金属与资源",
+      "title": "Current price of silver as of Monday , Dec . 21 , 2026",
+      "url": "https://fortune.com/article/current-price-of-silver-12-21-2026/",
+      "source": "fortune.com",
+      "publishedAt": "2026-12-21T13:15:00Z",
+      "fetchedAt": "2026-12-21T19:08:13.758Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://fortune.com/article/current-price-of-silver-12-21-2026/"
+    },
+    {
+      "id": "d663ef6348d3000b",
+      "category": "金属与资源",
+      "title": "Andean Precious Metals Reports Updated Technical Studies for the Golden Queen Mine",
+      "url": "https://www.owensoundsuntimes.com/press-releases/business-wire/andean-precious-metals-reports-updated-technical-studies-for-the-golden-queen-mine/",
+      "source": "owensoundsuntimes.com",
+      "publishedAt": "2026-12-21T13:15:00Z",
+      "fetchedAt": "2026-12-21T19:08:13.758Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.owensoundsuntimes.com/press-releases/business-wire/andean-precious-metals-reports-updated-technical-studies-for-the-golden-queen-mine/"
+    },
+    {
+      "id": "fef8c8e0ff671a38",
+      "category": "数字资产",
+      "title": "Aktueller Marktbericht zu Bitcoinkurs , Etherkurs und Ripplekurs",
+      "url": "https://www.finanzen.ch/nachrichten/devisen/aktueller-marktbericht-zu-bitcoinkurs-etherkurs-und-ripplekurs-1036849037",
+      "source": "finanzen.ch",
+      "publishedAt": "2026-12-21T13:15:00Z",
+      "fetchedAt": "2026-12-21T19:08:13.758Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "比特币",
+        "加密货币"
+      ],
+      "industries": [
+        "数字资产"
+      ],
+      "regions": [
+        "Switzerland"
+      ],
+      "relatedCodes": [],
+      "impact": "待观察",
+      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.finanzen.ch/nachrichten/devisen/aktueller-marktbericht-zu-bitcoinkurs-etherkurs-und-ripplekurs-1036849037"
+    },
+    {
+      "id": "47db76d2433d99a3",
+      "category": "金属与资源",
+      "title": "Eckenhagen : Goldene Hochzeit von Ulrike und Dieter Reuschler",
+      "url": "https://www.ksta.de:443/region/oberberg/eckenhagen-goldene-hochzeit-von-ulrike-und-dieter-reuschler-1445553",
+      "source": "ksta.de",
+      "publishedAt": "2026-12-21T13:15:00Z",
+      "fetchedAt": "2026-12-21T19:08:13.758Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.ksta.de:443/region/oberberg/eckenhagen-goldene-hochzeit-von-ulrike-und-dieter-reuschler-1445553"
+    },
+    {
+      "id": "ae5577aa23cf1354",
+      "category": "金属与资源",
+      "title": "German Village cafe intruder arrested for copper theft - WHIO TV 7 and WHIO Radio",
+      "url": "https://www.whio.com/news/local/35-year-old-man-accused-breaking-entering-is-charged/RJKV6NB3RVA65O35T3UI3MDGYI/",
+      "source": "whio.com",
+      "publishedAt": "2026-12-21T13:15:00Z",
+      "fetchedAt": "2026-12-21T19:08:13.758Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.whio.com/news/local/35-year-old-man-accused-breaking-entering-is-charged/RJKV6NB3RVA65O35T3UI3MDGYI/"
+    },
+    {
+      "id": "f65e2a1922672741",
+      "category": "数字资产",
+      "title": "Bitcoin Slips Below $46K After $902M in Weekly ETF Outflows",
+      "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
+      "source": "cointelegraph.com",
+      "publishedAt": "2026-12-21T13:15:00Z",
+      "fetchedAt": "2026-12-21T19:08:13.758Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "比特币",
+        "加密货币"
+      ],
+      "industries": [
+        "数字资产"
+      ],
+      "regions": [
+        "China"
+      ],
+      "relatedCodes": [],
+      "impact": "待观察",
+      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows"
+    },
+    {
+      "id": "4e249b8bcd156c5f",
+      "category": "数字资产",
+      "title": "Hong Kong Tells Crypto Brokers to Halt Withdrawals Without Safeguards",
+      "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
+      "source": "cointelegraph.com",
+      "publishedAt": "2026-12-21T13:15:00Z",
+      "fetchedAt": "2026-12-21T19:08:13.758Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "比特币",
+        "加密货币"
+      ],
+      "industries": [
+        "数字资产"
+      ],
+      "regions": [
+        "China"
+      ],
+      "relatedCodes": [],
+      "impact": "待观察",
+      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards"
+    },
+    {
+      "id": "892ece77847a5a32",
+      "category": "能源与航运",
+      "title": "Current price of oil as of Dec . 21 , 2026",
+      "url": "https://fortune.com/article/price-of-oil-12-21-2026/",
+      "source": "fortune.com",
+      "publishedAt": "2026-12-21T13:15:00Z",
+      "fetchedAt": "2026-12-21T19:08:13.758Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://fortune.com/article/price-of-oil-12-21-2026/"
+    },
     {
       "id": "b063cc9c2b1a376c",
       "category": "科技与产业",
@@ -1440,271 +1689,6 @@
       "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://ianslive.in/india-eye-team-gold-medal-sweep-at-world-archery-para-series-in-dubai--20261208214452"
-    },
-    {
-      "id": "cb23156e07ab4a19",
-      "category": "金属与资源",
-      "title": "Glencore anchors copper growth in $13 . 5 billion Argentina bet",
-      "url": "https://www.mining.com/glencore-anchors-copper-growth-in-13-5-billion-argentina-bet/",
-      "source": "mining.com",
-      "publishedAt": "2026-12-08T17:15:00Z",
-      "fetchedAt": "2026-12-09T01:54:15.569Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "Canada"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "偏正面",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.mining.com/glencore-anchors-copper-growth-in-13-5-billion-argentina-bet/"
-    },
-    {
-      "id": "d648966b2fd52a82",
-      "category": "金属与资源",
-      "title": "Dr Samia to officially open Nyanzaga Gold Mine operations in Jan 2027",
-      "url": "https://dailynews.co.tz/dr-samia-to-officially-open-nyanzaga-gold-mine-operations-in-jan-2027/",
-      "source": "dailynews.co.tz",
-      "publishedAt": "2026-12-08T17:15:00Z",
-      "fetchedAt": "2026-12-09T01:54:15.569Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "Tanzania"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://dailynews.co.tz/dr-samia-to-officially-open-nyanzaga-gold-mine-operations-in-jan-2027/"
-    },
-    {
-      "id": "588d003feebf20af",
-      "category": "能源与航运",
-      "title": "Nigeria $1 Billion Azikel Refinery targets March 2027 start as state oil firm takes bulk of output",
-      "url": "https://nationalaccordnewspaper.com/nigerias-1-billion-azikel-refinery-targets-march-2027-start-as-state-oil-firm-takes-bulk-of-output/",
-      "source": "nationalaccordnewspaper.com",
-      "publishedAt": "2026-12-07T11:45:00Z",
-      "fetchedAt": "2026-12-08T15:36:23.430Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "Nigeria"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://nationalaccordnewspaper.com/nigerias-1-billion-azikel-refinery-targets-march-2027-start-as-state-oil-firm-takes-bulk-of-output/"
-    },
-    {
-      "id": "e27193e37be086e2",
-      "category": "金属与资源",
-      "title": "India dominate 2026 Commonwealth Wrestling Championships , sweep all 30 senior gold medals to finish with 59 medals",
-      "url": "http://www.calcuttanews.net/news/279488191/india-dominate-2026-commonwealth-wrestling-championships-sweep-all-30-senior-gold-medals-to-finish-with-59-medals",
-      "source": "calcuttanews.net",
-      "publishedAt": "2026-12-07T11:45:00Z",
-      "fetchedAt": "2026-12-08T15:36:23.430Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "India"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "http://www.calcuttanews.net/news/279488191/india-dominate-2026-commonwealth-wrestling-championships-sweep-all-30-senior-gold-medals-to-finish-with-59-medals"
-    },
-    {
-      "id": "ae6c424d6c40ba0b",
-      "category": "能源与航运",
-      "title": "અમેરિકા 7 શરતો માની લે , તો તરત હોર્મુઝ ખોલી દઈશું : ઈરાને 2 દિવસનો સમય આપ્યો , કહ્યું - US છેલ્લા 47 વર્ષથી અમને ઝુકવવાનો પ્રયાસ કરી રહ્યું છે - Iran Abbas Araghchi Proposes Opening Strait Of Hormuz US Accepts 7 Conditions ; CIA Chief John Ratcliffe...",
-      "url": "https://www.divyabhaskar.co.in/international/news/iran-foreign-minister-abbas-araghchi-proposes-opening-strait-of-hormuz-us-accepts-7-demands-two-days-139913623.html",
-      "source": "divyabhaskar.co.in",
-      "publishedAt": "2026-12-07T11:45:00Z",
-      "fetchedAt": "2026-12-08T15:36:23.430Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "India"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502",
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.divyabhaskar.co.in/international/news/iran-foreign-minister-abbas-araghchi-proposes-opening-strait-of-hormuz-us-accepts-7-demands-two-days-139913623.html"
-    },
-    {
-      "id": "9cbab9edad0a1eef",
-      "category": "能源与航运",
-      "title": "US Fighter Jet Likely Downed by Friendly Fire Near Strait of Hormuz",
-      "url": "https://www.wmal.com/2026/12/07/us-fighter-jet-likely-downed-by-friendly-fire-near-strait-of-hormuz/",
-      "source": "wmal.com",
-      "publishedAt": "2026-12-07T11:45:00Z",
-      "fetchedAt": "2026-12-08T15:36:23.430Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502",
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.wmal.com/2026/12/07/us-fighter-jet-likely-downed-by-friendly-fire-near-strait-of-hormuz/"
-    },
-    {
-      "id": "0587a627eed692db",
-      "category": "金属与资源",
-      "title": "Metalik nokti su najveći hit zime 2026 : 3 efektne ideje za manikir",
-      "url": "https://zena.blic.rs/lepota/metalik-nokti-su-najveci-hit-zime-2026-3-efektne-ideje-za-manikir/v4z5xx6",
-      "source": "zena.blic.rs",
-      "publishedAt": "2026-12-07T11:45:00Z",
-      "fetchedAt": "2026-12-08T15:36:23.430Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "Serbia"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://zena.blic.rs/lepota/metalik-nokti-su-najveci-hit-zime-2026-3-efektne-ideje-za-manikir/v4z5xx6"
-    },
-    {
-      "id": "3b1474c10e3fc1ec",
-      "category": "数字资产",
-      "title": "Bitcoin crash : Deutsche Bank says watch these 3 things before the sell - off ends",
-      "url": "https://www.aol.com/articles/bitcoin-crash-deutsche-bank-says-110546000.html",
-      "source": "aol.com",
-      "publishedAt": "2026-12-07T11:45:00Z",
-      "fetchedAt": "2026-12-08T15:36:23.430Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "比特币",
-        "加密货币"
-      ],
-      "industries": [
-        "数字资产"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.aol.com/articles/bitcoin-crash-deutsche-bank-says-110546000.html"
     }
   ]
 }
