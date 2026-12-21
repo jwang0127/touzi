@@ -1,13 +1,11 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-21T02:16:12.718Z",
-  "newsUpdatedAt": "2026-12-20T13:28:33.877Z",
-  "assetsUpdatedAt": "2026-12-21T02:16:12.718Z",
+  "generatedAt": "2026-12-21T09:11:59.675Z",
+  "newsUpdatedAt": "2026-12-21T09:11:59.675Z",
+  "assetsUpdatedAt": "2026-12-21T09:11:59.675Z",
   "sourceStatus": {
-    "state": "REVIEW",
-    "errors": [
-      "GDELT：HTTP 429"
-    ],
+    "state": "PASS",
+    "errors": [],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
       "腾讯财经全球行情",
@@ -19,10 +17,10 @@
     {
       "id": "sh000001",
       "name": "上证指数",
-      "price": 3629.43,
-      "changePercent": 0.27,
+      "price": 3624.26,
+      "changePercent": 0.12,
       "unit": "CNY",
-      "asOf": "2026-12-21T10:17:30+08:00",
+      "asOf": "2026-12-21T16:14:27+08:00",
       "source": "腾讯财经A股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -30,10 +28,10 @@
     {
       "id": "sz399001",
       "name": "深证成指",
-      "price": 10809.95,
-      "changePercent": 0.82,
+      "price": 10833.03,
+      "changePercent": 1.03,
       "unit": "CNY",
-      "asOf": "2026-12-21T10:17:30+08:00",
+      "asOf": "2026-12-21T16:14:33+08:00",
       "source": "腾讯财经A股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -41,10 +39,10 @@
     {
       "id": "hkHSI",
       "name": "恒生指数",
-      "price": 22171.78,
-      "changePercent": 0.75,
+      "price": 22214.8,
+      "changePercent": 0.95,
       "unit": "HKD",
-      "asOf": "2026-12-21T10:02:33+08:00",
+      "asOf": "2026-12-21T16:57:03+08:00",
       "source": "腾讯财经港股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -52,10 +50,10 @@
     {
       "id": "hkHSCEI",
       "name": "恒生国企指数",
-      "price": 7583.04,
-      "changePercent": 0.91,
+      "price": 7603.5,
+      "changePercent": 1.18,
       "unit": "HKD",
-      "asOf": "2026-12-21T10:02:32+08:00",
+      "asOf": "2026-12-21T16:08:26+08:00",
       "source": "腾讯财经港股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -96,10 +94,10 @@
     {
       "id": "hf_GC",
       "name": "纽约黄金",
-      "price": 3678.98,
-      "changePercent": 0.03,
+      "price": 3663.2,
+      "changePercent": -0.4,
       "unit": "USD",
-      "asOf": "2026-12-21T10:17:02-04:00",
+      "asOf": "2026-12-21T17:12:36-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -107,10 +105,10 @@
     {
       "id": "hf_CL",
       "name": "纽约原油",
-      "price": 81.41,
-      "changePercent": 0.89,
+      "price": 80.34,
+      "changePercent": -0.43,
       "unit": "USD",
-      "asOf": "2026-12-21T10:16:43-04:00",
+      "asOf": "2026-12-21T17:13:03-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -118,10 +116,10 @@
     {
       "id": "hf_HG",
       "name": "纽约铜",
-      "price": 553.31,
-      "changePercent": 1.53,
+      "price": 548.16,
+      "changePercent": 0.58,
       "unit": "USD",
-      "asOf": "2026-12-21T10:17:02-04:00",
+      "asOf": "2026-12-21T17:13:03-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -129,16 +127,314 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 46090,
-      "changePercent": -1.3330485515145192,
+      "price": 45416,
+      "changePercent": -2.1147083355003837,
       "unit": "USD",
-      "asOf": "2026-12-21T02:16:35.000Z",
+      "asOf": "2026-12-21T09:12:09.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "b063cc9c2b1a376c",
+      "category": "科技与产业",
+      "title": "LG reportedly turns to AI and humanoid robots as Chinese rivals pressure appliance business",
+      "url": "https://www.digitimes.com/news/a20261221VL209/lg-business-robot-nvidia-lg-electronics.html",
+      "source": "digitimes.com",
+      "publishedAt": "2026-12-21T06:15:00Z",
+      "fetchedAt": "2026-12-21T09:11:59.675Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "AI",
+        "半导体",
+        "机器人",
+        "创新药"
+      ],
+      "industries": [
+        "科技",
+        "医药"
+      ],
+      "regions": [
+        "China"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.digitimes.com/news/a20261221VL209/lg-business-robot-nvidia-lg-electronics.html"
+    },
+    {
+      "id": "f1250714b74ad829",
+      "category": "能源与航运",
+      "title": "Two oil tankers catch fire after hitting sea mines in Strait of Hormuz : Report",
+      "url": "http://www.azerbaijannews.net/news/279515784/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report",
+      "source": "azerbaijannews.net",
+      "publishedAt": "2026-12-21T06:15:00Z",
+      "fetchedAt": "2026-12-21T09:11:59.675Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "Azerbaijan"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502",
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "http://www.azerbaijannews.net/news/279515784/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report"
+    },
+    {
+      "id": "02c5505a24ca82e2",
+      "category": "能源与航运",
+      "title": "Nigeria : NNPC / Seplat Energy Joint Venture Donates $6 . 16 Million Eket Airstrip , Three Aircraft to NAF",
+      "url": "https://allafrica.com/stories/202612210151.html",
+      "source": "allafrica.com",
+      "publishedAt": "2026-12-21T06:15:00Z",
+      "fetchedAt": "2026-12-21T09:11:59.675Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "Nigeria"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502",
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://allafrica.com/stories/202612210151.html"
+    },
+    {
+      "id": "09540fb8a7462730",
+      "category": "能源与航运",
+      "title": "US households using natural gas expected to spend less on heat this winter , government forecasts",
+      "url": "https://www.mysuncoast.com/2026/12/21/us-households-using-natural-gas-expected-spend-less-heat-this-winter-government-forecasts/",
+      "source": "mysuncoast.com",
+      "publishedAt": "2026-12-21T06:15:00Z",
+      "fetchedAt": "2026-12-21T09:11:59.675Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.mysuncoast.com/2026/12/21/us-households-using-natural-gas-expected-spend-less-heat-this-winter-government-forecasts/"
+    },
+    {
+      "id": "b154394000f4877f",
+      "category": "金属与资源",
+      "title": "Gold rises on softer greenback ahead of key US inflation data",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data",
+      "source": "businesstimes.com.sg",
+      "publishedAt": "2026-12-21T06:15:00Z",
+      "fetchedAt": "2026-12-21T09:11:59.675Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Singapore"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "偏正面",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data"
+    },
+    {
+      "id": "aa940cf39eff9b6f",
+      "category": "金属与资源",
+      "title": "Gold , silver prices today , 21 December : Check retail rates of 24K , 22K , 18K gold , 999 fine silver Chennai , Mumbai , Delhi",
+      "url": "https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-21-dec-retail-rate-city-chennai-mumbai-delhi-bangalore-coimbatore-kolkata-11797825411206.html",
+      "source": "livemint.com",
+      "publishedAt": "2026-12-21T06:15:00Z",
+      "fetchedAt": "2026-12-21T09:11:59.675Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "India"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502",
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-21-dec-retail-rate-city-chennai-mumbai-delhi-bangalore-coimbatore-kolkata-11797825411206.html"
+    },
+    {
+      "id": "509c64c8e3c4eef8",
+      "category": "能源与航运",
+      "title": "Neznáme strely zasiahli dve lode v Hormuzskom prielive , na palubách vypukli požiare",
+      "url": "https://www.aktuality.sk/clanok/rdOUf2u/nezname-strely-zasiahli-dve-lode-v-hormuzskom-prielive-na-palubach-vypukli-poziare/",
+      "source": "aktuality.sk",
+      "publishedAt": "2026-12-21T06:15:00Z",
+      "fetchedAt": "2026-12-21T09:11:59.675Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "Slovak Republic"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.aktuality.sk/clanok/rdOUf2u/nezname-strely-zasiahli-dve-lode-v-hormuzskom-prielive-na-palubach-vypukli-poziare/"
+    },
+    {
+      "id": "3237eb201e44e8ad",
+      "category": "全球与地区",
+      "title": "Jaipur centuries - old jewellery legacy shines globally as hopes of US tariff relief lift India gemstone export sector",
+      "url": "https://www.livemint.com/industry/manufacturing/jaipurs-centuries-old-jewellery-legacy-shines-globally-as-hopes-of-us-tariff-relief-lift-india-s-gemstone-export-sector-11797825440777.html",
+      "source": "livemint.com",
+      "publishedAt": "2026-12-21T06:15:00Z",
+      "fetchedAt": "2026-12-21T09:11:59.675Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "国际局势",
+        "地区动态"
+      ],
+      "industries": [
+        "能源",
+        "航运",
+        "军工"
+      ],
+      "regions": [
+        "India"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.livemint.com/industry/manufacturing/jaipurs-centuries-old-jewellery-legacy-shines-globally-as-hopes-of-us-tariff-relief-lift-india-s-gemstone-export-sector-11797825440777.html"
+    },
+    {
+      "id": "3166ea737c7d4dfa",
+      "category": "A股与政策",
+      "title": "Nikkei , Yen , Hang Seng : Asiens Börsen folgen Wall Street ins Plus – Zinssorgen bleiben",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-yen-hang-seng-asiens-boersen-folgen-wall-street-ins-plus-zinssorgen-bleiben/100279325.html",
+      "source": "handelsblatt.com",
+      "publishedAt": "2026-12-21T06:15:00Z",
+      "fetchedAt": "2026-12-21T09:11:59.675Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "A股",
+        "港股",
+        "政策"
+      ],
+      "industries": [
+        "A股",
+        "港股",
+        "中国经济"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "relatedCodes": [],
+      "impact": "待观察",
+      "whyItMatters": "可能改变市场风险偏好、资金成本或相关行业政策预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-yen-hang-seng-asiens-boersen-folgen-wall-street-ins-plus-zinssorgen-bleiben/100279325.html"
+    },
     {
       "id": "cd1214f06ba1caa5",
       "category": "数字资产",
@@ -1409,287 +1705,6 @@
       "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://www.aol.com/articles/bitcoin-crash-deutsche-bank-says-110546000.html"
-    },
-    {
-      "id": "05078a368122d19b",
-      "category": "能源与航运",
-      "title": "Indian Oil board approves four green energy , refining and petrochemical projects worth Rs 16 , 649 crore",
-      "url": "http://www.calcuttanews.net/news/279485465/indian-oil-board-approves-four-green-energy-refining-and-petrochemical-projects-worth-rs-16649-crore",
-      "source": "calcuttanews.net",
-      "publishedAt": "2026-12-07T11:45:00Z",
-      "fetchedAt": "2026-12-08T15:36:23.430Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "India"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "http://www.calcuttanews.net/news/279485465/indian-oil-board-approves-four-green-energy-refining-and-petrochemical-projects-worth-rs-16649-crore"
-    },
-    {
-      "id": "0430f22ba38a642c",
-      "category": "全球与地区",
-      "title": "Tariffs Announced for Other Countries - Tariff Southeast AgNET",
-      "url": "https://southeastagnet.com/2026/12/07/tariffs-announced-other-countries/",
-      "source": "southeastagnet.com",
-      "publishedAt": "2026-12-07T11:45:00Z",
-      "fetchedAt": "2026-12-08T15:36:23.430Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "国际局势",
-        "地区动态"
-      ],
-      "industries": [
-        "能源",
-        "航运",
-        "军工"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://southeastagnet.com/2026/12/07/tariffs-announced-other-countries/"
-    },
-    {
-      "id": "a507569b0368db6b",
-      "category": "数字资产",
-      "title": "Bitcoin rebounds after testing $40K",
-      "url": "https://seekingalpha.com/news/4679782-bitcoin-rebounds-after-testing-40k",
-      "source": "seekingalpha.com",
-      "publishedAt": "2026-12-06T16:00:00Z",
-      "fetchedAt": "2026-12-07T02:37:15.746Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "比特币",
-        "加密货币"
-      ],
-      "industries": [
-        "数字资产"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://seekingalpha.com/news/4679782-bitcoin-rebounds-after-testing-40k"
-    },
-    {
-      "id": "e4e317807aa2c2f9",
-      "category": "A股与政策",
-      "title": "A股周末大信号 ！ 600亿元回购增持 、 8000亿元ETF ， 国家队 在内资金 ， 正以更大力度入市 _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202612063948579785.html",
-      "source": "finance.eastmoney.com",
-      "publishedAt": "2026-12-06T16:00:00Z",
-      "fetchedAt": "2026-12-07T02:37:15.746Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "A股",
-        "港股",
-        "政策"
-      ],
-      "industries": [
-        "A股",
-        "港股",
-        "中国经济"
-      ],
-      "regions": [
-        "China"
-      ],
-      "relatedCodes": [
-        "300059"
-      ],
-      "impact": "偏正面",
-      "whyItMatters": "可能改变市场风险偏好、资金成本或相关行业政策预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://finance.eastmoney.com/a/202612063948579785.html"
-    },
-    {
-      "id": "6fe62e87a90dc54e",
-      "category": "能源与航运",
-      "title": "Environmental advocates sue over oil and gas drilling in Ohio only national forest",
-      "url": "https://www.wtol.com/article/news/local/ohio/advocates-fight-federal-plan-fracking-ohio-wayne-national-forest/530-975c806d-4ad4-4474-8e9b-da8913cc8a0c",
-      "source": "wtol.com",
-      "publishedAt": "2026-12-06T16:00:00Z",
-      "fetchedAt": "2026-12-07T02:37:15.746Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.wtol.com/article/news/local/ohio/advocates-fight-federal-plan-fracking-ohio-wayne-national-forest/530-975c806d-4ad4-4474-8e9b-da8913cc8a0c"
-    },
-    {
-      "id": "b8d9de7c0d19119f",
-      "category": "能源与航运",
-      "title": "ðŸŽ¥U . S . forces destroy another Iranian sea drone in Straight of Hormuz",
-      "url": "https://hayspost.com/posts/8ccd3727-a6ce-4199-ad37-9f18f7c73fbe",
-      "source": "hayspost.com",
-      "publishedAt": "2026-12-06T16:00:00Z",
-      "fetchedAt": "2026-12-07T02:37:15.746Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502",
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://hayspost.com/posts/8ccd3727-a6ce-4199-ad37-9f18f7c73fbe"
-    },
-    {
-      "id": "d4e056fd379b10fc",
-      "category": "能源与航运",
-      "title": "State highlights HEAP energy assistance program",
-      "url": "https://www.pressrepublican.com/news/state-highlights-heap-energy-assistance-program/article_b704712a-4cdb-46e7-8f4d-1f3849312da4.html",
-      "source": "pressrepublican.com",
-      "publishedAt": "2026-12-06T16:00:00Z",
-      "fetchedAt": "2026-12-07T02:37:15.746Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.pressrepublican.com/news/state-highlights-heap-energy-assistance-program/article_b704712a-4cdb-46e7-8f4d-1f3849312da4.html"
-    },
-    {
-      "id": "3816e2dbcff829cf",
-      "category": "金属与资源",
-      "title": "Huge car bomb was used in Pakistan gold mine attack , officals say",
-      "url": "http://www.jpost.com/international/article-917298",
-      "source": "jpost.com",
-      "publishedAt": "2026-12-06T16:00:00Z",
-      "fetchedAt": "2026-12-07T02:37:15.746Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "Israel"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "http://www.jpost.com/international/article-917298"
-    },
-    {
-      "id": "c24ae379eb44cfbb",
-      "category": "全球与地区",
-      "title": "Trump China trade war : Why tariffs really wont bring back American manufacturing",
-      "url": "https://www.vox.com/podcasts/512919/trump-tariffs-furniture-manufacturing-china-america",
-      "source": "vox.com",
-      "publishedAt": "2026-12-05T12:30:00Z",
-      "fetchedAt": "2026-12-05T20:37:46.328Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "国际局势",
-        "地区动态"
-      ],
-      "industries": [
-        "能源",
-        "航运",
-        "军工"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.vox.com/podcasts/512919/trump-tariffs-furniture-manufacturing-china-america"
     }
   ]
 }
