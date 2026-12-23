@@ -1,13 +1,11 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-23T17:56:00.076Z",
-  "newsUpdatedAt": "2026-12-21T19:08:13.758Z",
-  "assetsUpdatedAt": "2026-12-23T17:56:00.076Z",
+  "generatedAt": "2026-12-23T23:08:35.960Z",
+  "newsUpdatedAt": "2026-12-23T23:08:35.960Z",
+  "assetsUpdatedAt": "2026-12-23T23:08:35.960Z",
   "sourceStatus": {
-    "state": "REVIEW",
-    "errors": [
-      "GDELT：HTTP 429"
-    ],
+    "state": "PASS",
+    "errors": [],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
       "腾讯财经全球行情",
@@ -63,10 +61,10 @@
     {
       "id": "usDJI",
       "name": "道琼斯",
-      "price": 49930.47,
-      "changePercent": 0.3,
+      "price": 50106.46,
+      "changePercent": 0.65,
       "unit": "USD",
-      "asOf": "2026-12-23T12:56:40-04:00",
+      "asOf": "2026-12-23T16:35:03-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -74,10 +72,10 @@
     {
       "id": "usIXIC",
       "name": "纳斯达克",
-      "price": 24893.35,
-      "changePercent": 0.6,
+      "price": 25028.96,
+      "changePercent": 1.14,
       "unit": "USD",
-      "asOf": "2026-12-23T12:56:40-04:00",
+      "asOf": "2026-12-23T17:15:59-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -85,10 +83,10 @@
     {
       "id": "usINX",
       "name": "标普500",
-      "price": 7345.04,
-      "changePercent": 0.37,
+      "price": 7378.44,
+      "changePercent": 0.82,
       "unit": "USD",
-      "asOf": "2026-12-23T12:56:40-04:00",
+      "asOf": "2026-12-23T16:31:24-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -96,10 +94,10 @@
     {
       "id": "hf_GC",
       "name": "纽约黄金",
-      "price": 3624.19,
-      "changePercent": 0.47,
+      "price": 3640.25,
+      "changePercent": 0.6,
       "unit": "USD",
-      "asOf": "2026-12-24T01:56:00-04:00",
+      "asOf": "2026-12-24T07:09:03-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -107,10 +105,10 @@
     {
       "id": "hf_CL",
       "name": "纽约原油",
-      "price": 81.28,
-      "changePercent": -3.62,
+      "price": 81.2,
+      "changePercent": -0.11,
       "unit": "USD",
-      "asOf": "2026-12-24T01:55:54-04:00",
+      "asOf": "2026-12-24T07:08:56-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -118,10 +116,10 @@
     {
       "id": "hf_HG",
       "name": "纽约铜",
-      "price": 547.29,
-      "changePercent": 0.35,
+      "price": 550.06,
+      "changePercent": 0.53,
       "unit": "USD",
-      "asOf": "2026-12-24T01:56:05-04:00",
+      "asOf": "2026-12-24T07:09:03-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -129,16 +127,340 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 46848,
-      "changePercent": 4.029408570107148,
+      "price": 46956,
+      "changePercent": -3.434202439245234,
       "unit": "USD",
-      "asOf": "2026-12-23T17:56:45.000Z",
+      "asOf": "2026-12-23T23:08:25.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "3c468990e26c3d52",
+      "category": "金属与资源",
+      "title": "Perseverance Metals Provides Corporate Update",
+      "url": "https://www.thesudburystar.com/press-releases/newsfile/perseverance-metals-provides-corporate-update/",
+      "source": "thesudburystar.com",
+      "publishedAt": "2026-12-23T21:15:00Z",
+      "fetchedAt": "2026-12-23T23:08:35.960Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.thesudburystar.com/press-releases/newsfile/perseverance-metals-provides-corporate-update/"
+    },
+    {
+      "id": "14e15d88402aacc3",
+      "category": "全球与地区",
+      "title": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
+      "url": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
+      "source": "batonrougepost.com",
+      "publishedAt": "2026-12-23T21:15:00Z",
+      "fetchedAt": "2026-12-23T23:08:35.960Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "国际局势",
+        "地区动态"
+      ],
+      "industries": [
+        "能源",
+        "航运",
+        "军工"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [],
+      "impact": "待观察",
+      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war"
+    },
+    {
+      "id": "1a99564b9c0e555b",
+      "category": "能源与航运",
+      "title": "Asia fuel oil faces downside risk in early 2027 as supplies improve",
+      "url": "https://www.hydrocarbonprocessing.com/news/2026/12/asia-fuel-oil-faces-downside-risk-in-early-2027-as-supplies-improve/",
+      "source": "hydrocarbonprocessing.com",
+      "publishedAt": "2026-12-23T21:15:00Z",
+      "fetchedAt": "2026-12-23T23:08:35.960Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "偏负面",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.hydrocarbonprocessing.com/news/2026/12/asia-fuel-oil-faces-downside-risk-in-early-2027-as-supplies-improve/"
+    },
+    {
+      "id": "fc6494680fadad71",
+      "category": "能源与航运",
+      "title": "Abu Dhabi IRH Global Trading to invest $1 . 25 B in energy unit of India Essar",
+      "url": "https://www.hydrocarbonprocessing.com/news/2026/12/abu-dhabis-irh-global-trading-to-invest-125-b-in-energy-unit-of-indias-essar/",
+      "source": "hydrocarbonprocessing.com",
+      "publishedAt": "2026-12-23T21:15:00Z",
+      "fetchedAt": "2026-12-23T23:08:35.960Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.hydrocarbonprocessing.com/news/2026/12/abu-dhabis-irh-global-trading-to-invest-125-b-in-energy-unit-of-indias-essar/"
+    },
+    {
+      "id": "b35bd644600ae005",
+      "category": "能源与航运",
+      "title": "Three Oil Tankers Struck By Drones Near Basra Port",
+      "url": "https://www.marinelink.com/news/three-oil-tankers-struck-drones-near-545325",
+      "source": "marinelink.com",
+      "publishedAt": "2026-12-23T21:15:00Z",
+      "fetchedAt": "2026-12-23T23:08:35.960Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.marinelink.com/news/three-oil-tankers-struck-drones-near-545325"
+    },
+    {
+      "id": "c8554b662d2aee16",
+      "category": "科技与产业",
+      "title": "Tesla vollzieht EMAG - Übernahme : Kartellamt genehmigt Roboter - Deal",
+      "url": "https://www.wlz-online.de/wirtschaft/tesla-kauft-teile-von-emag-kartellamt-genehmigt-roboter-deal-zr-94653439.html",
+      "source": "wlz-online.de",
+      "publishedAt": "2026-12-23T21:15:00Z",
+      "fetchedAt": "2026-12-23T23:08:35.960Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "AI",
+        "半导体",
+        "机器人",
+        "创新药"
+      ],
+      "industries": [
+        "科技",
+        "医药"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.wlz-online.de/wirtschaft/tesla-kauft-teile-von-emag-kartellamt-genehmigt-roboter-deal-zr-94653439.html"
+    },
+    {
+      "id": "67872e69661801db",
+      "category": "金属与资源",
+      "title": "B . C . reaffirms northwest gold mine substantial start status",
+      "url": "https://theprogress.com/2026/12/23/b-c-reaffirms-northwest-gold-mines-substantial-start-status/",
+      "source": "theprogress.com",
+      "publishedAt": "2026-12-23T21:15:00Z",
+      "fetchedAt": "2026-12-23T23:08:35.960Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://theprogress.com/2026/12/23/b-c-reaffirms-northwest-gold-mines-substantial-start-status/"
+    },
+    {
+      "id": "3bf9f295c0ffa471",
+      "category": "能源与航运",
+      "title": "Russian Oil Revenue Set To Drop By 6 %, Lowest Since",
+      "url": "https://www.marinelink.com/news/russian-oil-revenue-set-drop-lowest-545326",
+      "source": "marinelink.com",
+      "publishedAt": "2026-12-23T21:15:00Z",
+      "fetchedAt": "2026-12-23T23:08:35.960Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.marinelink.com/news/russian-oil-revenue-set-drop-lowest-545326"
+    },
+    {
+      "id": "61c7dde9cb513b36",
+      "category": "科技与产业",
+      "title": "NECC launching new Center for Applied Artificial Intelligence",
+      "url": "https://www.electric949.com/necc-launching-new-center-for-applied-artificial-intelligence/",
+      "source": "electric949.com",
+      "publishedAt": "2026-12-23T21:15:00Z",
+      "fetchedAt": "2026-12-23T23:08:35.960Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "AI",
+        "半导体",
+        "机器人",
+        "创新药"
+      ],
+      "industries": [
+        "科技",
+        "医药"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.electric949.com/necc-launching-new-center-for-applied-artificial-intelligence/"
+    },
+    {
+      "id": "7c82e2443a3afe19",
+      "category": "科技与产业",
+      "title": "India Biotech : From Building at Scale to Owning the Science",
+      "url": "https://www.biospectrumindia.com/views/17/29082/india-biotech-from-building-at-scale-to-owning-the-science.html",
+      "source": "biospectrumindia.com",
+      "publishedAt": "2026-12-23T21:15:00Z",
+      "fetchedAt": "2026-12-23T23:08:35.960Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "AI",
+        "半导体",
+        "机器人",
+        "创新药"
+      ],
+      "industries": [
+        "科技",
+        "医药"
+      ],
+      "regions": [
+        "India"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.biospectrumindia.com/views/17/29082/india-biotech-from-building-at-scale-to-owning-the-science.html"
+    },
     {
       "id": "6a937e0c755a68e9",
       "category": "金属与资源",
@@ -1351,344 +1673,6 @@
       "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://www.retaildive.com/news/amazon-tests-robots-texas-assist-delivery-drivers/877199/"
-    },
-    {
-      "id": "fc1e809fc976a142",
-      "category": "能源与航运",
-      "title": "IRGC reports explosions on four oil tankers near Strait of Hormuz",
-      "url": "https://en.apa.az/asia/irgc-reports-explosions-on-four-oil-tankers-near-strait-of-hormuz-542746",
-      "source": "en.apa.az",
-      "publishedAt": "2026-12-16T21:15:00Z",
-      "fetchedAt": "2026-12-17T00:14:43.349Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "Azerbaijan"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502",
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://en.apa.az/asia/irgc-reports-explosions-on-four-oil-tankers-near-strait-of-hormuz-542746"
-    },
-    {
-      "id": "2a554042e3f8acd5",
-      "category": "金属与资源",
-      "title": "Gold to recover to $4 , 100 in 2027 , silver to outperform and hit $50 – Commerzbank",
-      "url": "http://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank",
-      "source": "kitco.com",
-      "publishedAt": "2026-12-16T21:15:00Z",
-      "fetchedAt": "2026-12-17T00:14:43.349Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "China"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "http://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank"
-    },
-    {
-      "id": "b3af331563730b7d",
-      "category": "科技与产业",
-      "title": "Black Forest Labs acquires mimic robotics , robot hands and all · Digg",
-      "url": "https://digg.com/ai/d3e5hir9",
-      "source": "digg.com",
-      "publishedAt": "2026-12-10T15:00:00Z",
-      "fetchedAt": "2026-12-10T22:57:59.415Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "AI",
-        "半导体",
-        "机器人",
-        "创新药"
-      ],
-      "industries": [
-        "科技",
-        "医药"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://digg.com/ai/d3e5hir9"
-    },
-    {
-      "id": "16eb5d3776cf43d5",
-      "category": "金属与资源",
-      "title": "Daily Gold Trading Report - Thursday , December 10 , 2026",
-      "url": "https://www.investorideas.com/news/2026/mining/12101-daily-gold-trading-report-thursday-december-10-2026.asp",
-      "source": "investorideas.com",
-      "publishedAt": "2026-12-10T15:00:00Z",
-      "fetchedAt": "2026-12-10T22:57:59.415Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502",
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.investorideas.com/news/2026/mining/12101-daily-gold-trading-report-thursday-december-10-2026.asp"
-    },
-    {
-      "id": "08799342a2a6afeb",
-      "category": "能源与航运",
-      "title": "SOCAR strengthens energy partnership with Eswatini",
-      "url": "https://www.azernews.az/oil_and_gas/268997.html",
-      "source": "azernews.az",
-      "publishedAt": "2026-12-10T15:00:00Z",
-      "fetchedAt": "2026-12-10T22:57:59.415Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "Azerbaijan"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.azernews.az/oil_and_gas/268997.html"
-    },
-    {
-      "id": "39fd542aae4ccd13",
-      "category": "科技与产业",
-      "title": "Tech : A 142 billiárd forintos kérdés : a legnagyobb robotgyártókkal jön a GITEX World RobotiX",
-      "url": "https://hvg.hu/tudomany/20261210_fizikai-ai-gitex-world-robotix-2027-bejelentes",
-      "source": "hvg.hu",
-      "publishedAt": "2026-12-10T15:00:00Z",
-      "fetchedAt": "2026-12-10T22:57:59.415Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "AI",
-        "半导体",
-        "机器人",
-        "创新药"
-      ],
-      "industries": [
-        "科技",
-        "医药"
-      ],
-      "regions": [
-        "Hungary"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://hvg.hu/tudomany/20261210_fizikai-ai-gitex-world-robotix-2027-bejelentes"
-    },
-    {
-      "id": "e06b2e035ac9c555",
-      "category": "能源与航运",
-      "title": "WeaveGrid and Enphase Energy Collaborate to Expand Utility Orchestration Across Residential Battery Systems",
-      "url": "https://www.prnewswire.com/news-releases/weavegrid-and-enphase-energy-collaborate-to-expand-utility-orchestration-across-residential-battery-systems-302963485.html",
-      "source": "prnewswire.com",
-      "publishedAt": "2026-12-10T15:00:00Z",
-      "fetchedAt": "2026-12-10T22:57:59.415Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.prnewswire.com/news-releases/weavegrid-and-enphase-energy-collaborate-to-expand-utility-orchestration-across-residential-battery-systems-302963485.html"
-    },
-    {
-      "id": "cd7c6fca754cbeea",
-      "category": "能源与航运",
-      "title": "India allows refiners to use China , Hong Kong vessels to import oil , gas",
-      "url": "https://www.thehindubusinessline.com/economy/india-allows-refiners-to-use-china-hong-kong-vessels-to-import-oil-gas/article71792075.ece",
-      "source": "thehindubusinessline.com",
-      "publishedAt": "2026-12-08T17:15:00Z",
-      "fetchedAt": "2026-12-09T01:54:15.569Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "India"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.thehindubusinessline.com/economy/india-allows-refiners-to-use-china-hong-kong-vessels-to-import-oil-gas/article71792075.ece"
-    },
-    {
-      "id": "c72d21cd7f058b2d",
-      "category": "金属与资源",
-      "title": "The world is facing a critical shortage of metals these rock - eating microbes could help",
-      "url": "https://www.nature.com/articles/d41586-026-03961-9",
-      "source": "nature.com",
-      "publishedAt": "2026-12-08T17:15:00Z",
-      "fetchedAt": "2026-12-09T01:54:15.569Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.nature.com/articles/d41586-026-03961-9"
-    },
-    {
-      "id": "fc523f816eb31824",
-      "category": "金属与资源",
-      "title": "India eye team gold medal sweep at World Archery Para Series in Dubai",
-      "url": "https://ianslive.in/india-eye-team-gold-medal-sweep-at-world-archery-para-series-in-dubai--20261208214452",
-      "source": "ianslive.in",
-      "publishedAt": "2026-12-08T17:15:00Z",
-      "fetchedAt": "2026-12-09T01:54:15.569Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "India"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502",
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://ianslive.in/india-eye-team-gold-medal-sweep-at-world-archery-para-series-in-dubai--20261208214452"
     }
   ]
 }
