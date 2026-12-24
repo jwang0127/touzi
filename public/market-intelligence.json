@@ -1,11 +1,13 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-23T23:08:35.960Z",
+  "generatedAt": "2026-12-24T03:23:35.274Z",
   "newsUpdatedAt": "2026-12-23T23:08:35.960Z",
-  "assetsUpdatedAt": "2026-12-23T23:08:35.960Z",
+  "assetsUpdatedAt": "2026-12-24T03:23:35.274Z",
   "sourceStatus": {
-    "state": "PASS",
-    "errors": [],
+    "state": "REVIEW",
+    "errors": [
+      "GDELT：HTTP 429"
+    ],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
       "腾讯财经全球行情",
@@ -17,10 +19,10 @@
     {
       "id": "sh000001",
       "name": "上证指数",
-      "price": 3578.63,
-      "changePercent": -0.68,
+      "price": 3578.52,
+      "changePercent": 0,
       "unit": "CNY",
-      "asOf": "2026-12-23T16:14:27+08:00",
+      "asOf": "2026-12-24T11:24:18+08:00",
       "source": "腾讯财经A股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -28,10 +30,10 @@
     {
       "id": "sz399001",
       "name": "深证成指",
-      "price": 10437.29,
-      "changePercent": -1.73,
+      "price": 10474.52,
+      "changePercent": 0.36,
       "unit": "CNY",
-      "asOf": "2026-12-23T16:14:57+08:00",
+      "asOf": "2026-12-24T11:24:18+08:00",
       "source": "腾讯财经A股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -39,10 +41,10 @@
     {
       "id": "hkHSI",
       "name": "恒生指数",
-      "price": 22593.49,
-      "changePercent": 1.63,
+      "price": 22653.38,
+      "changePercent": 0.27,
       "unit": "HKD",
-      "asOf": "2026-12-23T18:31:07+08:00",
+      "asOf": "2026-12-24T11:09:16+08:00",
       "source": "腾讯财经港股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -50,10 +52,10 @@
     {
       "id": "hkHSCEI",
       "name": "恒生国企指数",
-      "price": 7706.27,
-      "changePercent": 1.65,
+      "price": 7731.51,
+      "changePercent": 0.33,
       "unit": "HKD",
-      "asOf": "2026-12-23T16:08:32+08:00",
+      "asOf": "2026-12-24T11:09:16+08:00",
       "source": "腾讯财经港股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -94,10 +96,10 @@
     {
       "id": "hf_GC",
       "name": "纽约黄金",
-      "price": 3640.25,
-      "changePercent": 0.6,
+      "price": 3644.52,
+      "changePercent": 0.72,
       "unit": "USD",
-      "asOf": "2026-12-24T07:09:03-04:00",
+      "asOf": "2026-12-24T11:24:10-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -105,10 +107,10 @@
     {
       "id": "hf_CL",
       "name": "纽约原油",
-      "price": 81.2,
-      "changePercent": -0.11,
+      "price": 81.11,
+      "changePercent": -0.22,
       "unit": "USD",
-      "asOf": "2026-12-24T07:08:56-04:00",
+      "asOf": "2026-12-24T11:23:44-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -116,10 +118,10 @@
     {
       "id": "hf_HG",
       "name": "纽约铜",
-      "price": 550.06,
-      "changePercent": 0.53,
+      "price": 550.46,
+      "changePercent": 0.6,
       "unit": "USD",
-      "asOf": "2026-12-24T07:09:03-04:00",
+      "asOf": "2026-12-24T11:23:21-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -127,10 +129,10 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 46956,
-      "changePercent": -3.434202439245234,
+      "price": 47045,
+      "changePercent": -0.08833429877949658,
       "unit": "USD",
-      "asOf": "2026-12-23T23:08:25.000Z",
+      "asOf": "2026-12-24T03:24:10.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
