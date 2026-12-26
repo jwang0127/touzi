@@ -1,13 +1,11 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-26T07:24:07.153Z",
-  "newsUpdatedAt": "2026-12-24T11:37:54.885Z",
-  "assetsUpdatedAt": "2026-12-26T07:24:07.153Z",
+  "generatedAt": "2026-12-26T14:56:46.789Z",
+  "newsUpdatedAt": "2026-12-26T14:56:46.789Z",
+  "assetsUpdatedAt": "2026-12-26T14:56:46.789Z",
   "sourceStatus": {
-    "state": "REVIEW",
-    "errors": [
-      "GDELT：HTTP 429"
-    ],
+    "state": "PASS",
+    "errors": [],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
       "腾讯财经全球行情",
@@ -129,16 +127,144 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 49002,
-      "changePercent": -1.4543945386693207,
+      "price": 49320,
+      "changePercent": -0.4232546809446112,
       "unit": "USD",
-      "asOf": "2026-12-26T07:23:39.000Z",
+      "asOf": "2026-12-26T14:56:34.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "4f4b27a4b744e260",
+      "category": "金属与资源",
+      "title": "Wall Street banks forecast gold 2027 rebound after sell - off , FT reports · Digg",
+      "url": "https://digg.com/world-business/p1i9qpfx",
+      "source": "digg.com",
+      "publishedAt": "2026-12-26T06:30:00Z",
+      "fetchedAt": "2026-12-26T14:56:46.789Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://digg.com/world-business/p1i9qpfx"
+    },
+    {
+      "id": "ae3f258a448a1df4",
+      "category": "能源与航运",
+      "title": "Iran tạo điều kiện đặc biệt cho tàu Trung Quốc qua Eo biển Hormuz",
+      "url": "https://baomoi.com/iran-tao-dieu-kien-dac-biet-cho-tau-trung-quoc-qua-eo-bien-hormuz-c56853583.epi",
+      "source": "baomoi.com",
+      "publishedAt": "2026-12-26T06:30:00Z",
+      "fetchedAt": "2026-12-26T14:56:46.789Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "Vietnam"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://baomoi.com/iran-tao-dieu-kien-dac-biet-cho-tau-trung-quoc-qua-eo-bien-hormuz-c56853583.epi"
+    },
+    {
+      "id": "9377956bd59e4fb3",
+      "category": "全球与地区",
+      "title": "Beyond tariffs : India next seafood revolution starts at the pond",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-tariffs-indias-next-seafood-revolution-starts-at-the-pond/article71856663.ece",
+      "source": "thehindubusinessline.com",
+      "publishedAt": "2026-12-26T06:30:00Z",
+      "fetchedAt": "2026-12-26T14:56:46.789Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "国际局势",
+        "地区动态"
+      ],
+      "industries": [
+        "能源",
+        "航运",
+        "军工"
+      ],
+      "regions": [
+        "India"
+      ],
+      "relatedCodes": [],
+      "impact": "待观察",
+      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.thehindubusinessline.com/economy/agri-business/beyond-tariffs-indias-next-seafood-revolution-starts-at-the-pond/article71856663.ece"
+    },
+    {
+      "id": "698bb9eeafbb0550",
+      "category": "能源与航运",
+      "title": "Households urged to seek out fixed deals ahead of January 1 energy price jump",
+      "url": "https://www.clactonandfrintongazette.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
+      "source": "clactonandfrintongazette.co.uk",
+      "publishedAt": "2026-12-26T06:30:00Z",
+      "fetchedAt": "2026-12-26T14:56:46.789Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "United Kingdom"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.clactonandfrintongazette.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/"
+    },
     {
       "id": "1238b14a5693ede4",
       "category": "能源与航运",
@@ -1563,128 +1689,6 @@
       "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://hindi.moneycontrol.com/news/your-money/gold-and-silver-prices-gold-and-silver-rebound-from-2-week-lows-on-mcx-will-the-upward-trend-continu-2488646.html"
-    },
-    {
-      "id": "00164eaf40b61d42",
-      "category": "数字资产",
-      "title": "Former Beijing official sentenced to 11 years in prison for bribery and money laundering involving Bitcoin",
-      "url": "https://www.globaltimes.cn/page/202612/1376434.shtml",
-      "source": "globaltimes.cn",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-19T00:36:59.917Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "比特币",
-        "加密货币"
-      ],
-      "industries": [
-        "数字资产"
-      ],
-      "regions": [
-        "China"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.globaltimes.cn/page/202612/1376434.shtml"
-    },
-    {
-      "id": "644683fb7ea312dc",
-      "category": "能源与航运",
-      "title": "TotalEnergies , Exxon et Santos lancent leur projet Papua LNG à 13 milliards deuros",
-      "url": "https://www.abcbourse.com/marches/newsContent/707803",
-      "source": "abcbourse.com",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-19T00:36:59.917Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "France"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.abcbourse.com/marches/newsContent/707803"
-    },
-    {
-      "id": "5d92b8e395215409",
-      "category": "能源与航运",
-      "title": "Oil nears US$88 as Gulf tanker attacks spread – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/17/oil-nears-us88-as-gulf-tanker-attacks-spread-2/",
-      "source": "ghanamma.com",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-19T00:36:59.917Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "Ghana"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.ghanamma.com/2026/12/17/oil-nears-us88-as-gulf-tanker-attacks-spread-2/"
-    },
-    {
-      "id": "a8238f7290444352",
-      "category": "科技与产业",
-      "title": "Il débarrasse la table en faisant le moonwalk : ce nouveau robot est capable de faire les tâches ménagères avec le style de Michael Jackson",
-      "url": "https://www.tf1info.fr/high-tech/il-debarrasse-la-table-en-faisant-le-moonwalk-ce-nouveau-robot-est-capable-de-faire-les-taches-menageres-avec-le-style-de-michael-jackson-2483125.html",
-      "source": "tf1info.fr",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-18T16:19:21.254Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "AI",
-        "半导体",
-        "机器人",
-        "创新药"
-      ],
-      "industries": [
-        "科技",
-        "医药"
-      ],
-      "regions": [],
-      "relatedCodes": [
-        "300308",
-        "300502"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.tf1info.fr/high-tech/il-debarrasse-la-table-en-faisant-le-moonwalk-ce-nouveau-robot-est-capable-de-faire-les-taches-menageres-avec-le-style-de-michael-jackson-2483125.html"
     }
   ]
 }
