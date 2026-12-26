@@ -1,11 +1,13 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-26T14:56:46.789Z",
-  "newsUpdatedAt": "2026-12-26T14:56:46.789Z",
-  "assetsUpdatedAt": "2026-12-26T14:56:46.789Z",
+  "generatedAt": "2026-12-26T19:26:33.272Z",
+  "newsUpdatedAt": "2026-12-26T19:26:33.272Z",
+  "assetsUpdatedAt": "2026-12-26T19:26:33.272Z",
   "sourceStatus": {
-    "state": "PASS",
-    "errors": [],
+    "state": "REVIEW",
+    "errors": [
+      "GDELT：HTTP 429"
+    ],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
       "腾讯财经全球行情",
@@ -127,10 +129,10 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 49320,
-      "changePercent": -0.4232546809446112,
+      "price": 49438,
+      "changePercent": 0.08527812652556623,
       "unit": "USD",
-      "asOf": "2026-12-26T14:56:34.000Z",
+      "asOf": "2026-12-26T19:27:50.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
@@ -144,7 +146,7 @@
       "url": "https://digg.com/world-business/p1i9qpfx",
       "source": "digg.com",
       "publishedAt": "2026-12-26T06:30:00Z",
-      "fetchedAt": "2026-12-26T14:56:46.789Z",
+      "fetchedAt": "2026-12-26T19:26:33.272Z",
       "evidence": "FACT",
       "analysisEvidence": "INFERENCE",
       "topics": [
@@ -178,7 +180,7 @@
       "url": "https://baomoi.com/iran-tao-dieu-kien-dac-biet-cho-tau-trung-quoc-qua-eo-bien-hormuz-c56853583.epi",
       "source": "baomoi.com",
       "publishedAt": "2026-12-26T06:30:00Z",
-      "fetchedAt": "2026-12-26T14:56:46.789Z",
+      "fetchedAt": "2026-12-26T19:26:33.272Z",
       "evidence": "FACT",
       "analysisEvidence": "INFERENCE",
       "topics": [
