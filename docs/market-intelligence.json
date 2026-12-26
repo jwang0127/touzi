@@ -1,8 +1,8 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-26T19:26:33.272Z",
-  "newsUpdatedAt": "2026-12-26T19:26:33.272Z",
-  "assetsUpdatedAt": "2026-12-26T19:26:33.272Z",
+  "generatedAt": "2026-12-26T23:43:25.959Z",
+  "newsUpdatedAt": "2026-12-26T23:43:25.959Z",
+  "assetsUpdatedAt": "2026-12-26T23:43:25.959Z",
   "sourceStatus": {
     "state": "REVIEW",
     "errors": [
@@ -129,16 +129,85 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 49438,
-      "changePercent": 0.08527812652556623,
+      "price": 49290,
+      "changePercent": -1.320539257621819,
       "unit": "USD",
-      "asOf": "2026-12-26T19:27:50.000Z",
+      "asOf": "2026-12-26T23:43:21.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "8d18bc1cf16c374e",
+      "category": "金属与资源",
+      "title": "Goldco Survey With Money . com Finds Well - Diversified Retirement Savers Nearly Three Times as Confident About Retirement",
+      "url": "http://www.dallassun.com/news/279526281/goldco-survey-with-moneycom-finds-well-diversified-retirement-savers-nearly-three-times-as-confident-about-retirement",
+      "source": "dallassun.com",
+      "publishedAt": "2026-12-26T23:30:00Z",
+      "fetchedAt": "2026-12-26T23:43:25.959Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "http://www.dallassun.com/news/279526281/goldco-survey-with-moneycom-finds-well-diversified-retirement-savers-nearly-three-times-as-confident-about-retirement"
+    },
+    {
+      "id": "0546f90692b4b0b3",
+      "category": "能源与航运",
+      "title": "A 2021 Chevrolet Tahoe 3 . 0L Duramax Owner Paid $3 , 200 to Fix an Oil Leak at 108 , 000 Miles , and Commenters Said Shops Near Them Charge $5 , 000 or More",
+      "url": "https://www.torquenews.com/18016/2021-chevrolet-tahoe-30-duramax-owner-paid-3200-fix-oil-leak-108000-miles-and-commenters-said",
+      "source": "torquenews.com",
+      "publishedAt": "2026-12-26T23:30:00Z",
+      "fetchedAt": "2026-12-26T23:43:25.959Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502",
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.torquenews.com/18016/2021-chevrolet-tahoe-30-duramax-owner-paid-3200-fix-oil-leak-108000-miles-and-commenters-said"
+    },
     {
       "id": "4f4b27a4b744e260",
       "category": "金属与资源",
@@ -1625,72 +1694,6 @@
       "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://www.punjabkesari.in/business/news/reliance-ongc-videsh-repsol-sign-7-5-billion-oil-deal-with-venezuela-2410128"
-    },
-    {
-      "id": "cfe6db686aace4fc",
-      "category": "科技与产业",
-      "title": "Horizon Robotics , Black Sesame say autonomous - driving chips unaffected by new US BIS rules",
-      "url": "https://www.digitimes.com/news/a20261217PD233/chips-horizon-robotics-chipmakers-automakers-production.html",
-      "source": "digitimes.com",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-19T00:36:59.917Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "AI",
-        "半导体",
-        "机器人",
-        "创新药"
-      ],
-      "industries": [
-        "科技",
-        "医药"
-      ],
-      "regions": [
-        "China"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.digitimes.com/news/a20261217PD233/chips-horizon-robotics-chipmakers-automakers-production.html"
-    },
-    {
-      "id": "c44caffc8797a421",
-      "category": "金属与资源",
-      "title": "Gold Silver Price : MCX पर 2 हफ्ते के निचले स्तर से सोने - चांदी में उछाल , क्या आगे भी बनी रहेगी तेजी",
-      "url": "https://hindi.moneycontrol.com/news/your-money/gold-and-silver-prices-gold-and-silver-rebound-from-2-week-lows-on-mcx-will-the-upward-trend-continu-2488646.html",
-      "source": "hindi.moneycontrol.com",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-19T00:36:59.917Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "India"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://hindi.moneycontrol.com/news/your-money/gold-and-silver-prices-gold-and-silver-rebound-from-2-week-lows-on-mcx-will-the-upward-trend-continu-2488646.html"
     }
   ]
 }
