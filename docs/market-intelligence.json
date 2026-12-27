@@ -1,8 +1,8 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-26T23:43:25.959Z",
-  "newsUpdatedAt": "2026-12-26T23:43:25.959Z",
-  "assetsUpdatedAt": "2026-12-26T23:43:25.959Z",
+  "generatedAt": "2026-12-27T05:55:03.555Z",
+  "newsUpdatedAt": "2026-12-27T05:55:03.555Z",
+  "assetsUpdatedAt": "2026-12-27T05:55:03.555Z",
   "sourceStatus": {
     "state": "REVIEW",
     "errors": [
@@ -129,16 +129,210 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 49290,
-      "changePercent": -1.320539257621819,
+      "price": 49221,
+      "changePercent": 0.5344446523549007,
       "unit": "USD",
-      "asOf": "2026-12-26T23:43:21.000Z",
+      "asOf": "2026-12-27T05:55:20.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "8ba4e0c936987aab",
+      "category": "金属与资源",
+      "title": "Gold Silver Prices December 27 : चांदी 1 , 65 , 000 रूपये , सोना 1 . 27 लाख के पार , जानें दिल्ली - मुंबई समेत 10 प्रमुख शहरों के भाव",
+      "url": "https://www.punjabkesari.com/business-news/gold-silver-rate-december-27-2026-24-22-18-carat-delhi-mumbai-patna/",
+      "source": "punjabkesari.com",
+      "publishedAt": "2026-12-27T05:30:00Z",
+      "fetchedAt": "2026-12-27T05:55:03.555Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "India"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.punjabkesari.com/business-news/gold-silver-rate-december-27-2026-24-22-18-carat-delhi-mumbai-patna/"
+    },
+    {
+      "id": "575250c829533f9a",
+      "category": "能源与航运",
+      "title": "Opinion : Polar bear mothers and cubs shouldnt pay for an oil gamble | Peak Oil News and Message Boards",
+      "url": "https://peakoil.com/enviroment/opinion-polar-bear-mothers-and-cubs-shouldnt-pay-for-an-oil-gamble",
+      "source": "peakoil.com",
+      "publishedAt": "2026-12-27T05:30:00Z",
+      "fetchedAt": "2026-12-27T05:55:03.555Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://peakoil.com/enviroment/opinion-polar-bear-mothers-and-cubs-shouldnt-pay-for-an-oil-gamble"
+    },
+    {
+      "id": "f3719102d6e576f4",
+      "category": "数字资产",
+      "title": "North Korean hackers used U . S . AI platforms to steal identities , documents and cryptocurrency ; more than 1 , 400 victims in scheme worth more …",
+      "url": "https://albeu.com/english/north-korean-hackers-used-u-s-ai-platforms-to-steal-identities-documents-and-cryptocurrency-more-than-1400-victims-in-scheme-worth-more/1155995/",
+      "source": "albeu.com",
+      "publishedAt": "2026-12-27T05:30:00Z",
+      "fetchedAt": "2026-12-27T05:55:03.555Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "比特币",
+        "加密货币"
+      ],
+      "industries": [
+        "数字资产"
+      ],
+      "regions": [
+        "Albania"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://albeu.com/english/north-korean-hackers-used-u-s-ai-platforms-to-steal-identities-documents-and-cryptocurrency-more-than-1400-victims-in-scheme-worth-more/1155995/"
+    },
+    {
+      "id": "0663735574d8acd2",
+      "category": "金属与资源",
+      "title": "Fans rush to purchase popular PepsiCo soda ahead of discontinuation : Liquid gold",
+      "url": "https://krcgtv.com/news/nation-world/mountain-dew-sweet-lightning-fans-cincinnati-stockpile-pepsico-soda-before-kfc-switches-to-coca-cola-beverages-leaving-peach-honey-flavor-without-restaurant-home-consumer-alerts",
+      "source": "krcgtv.com",
+      "publishedAt": "2026-12-27T05:30:00Z",
+      "fetchedAt": "2026-12-27T05:55:03.555Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://krcgtv.com/news/nation-world/mountain-dew-sweet-lightning-fans-cincinnati-stockpile-pepsico-soda-before-kfc-switches-to-coca-cola-beverages-leaving-peach-honey-flavor-without-restaurant-home-consumer-alerts"
+    },
+    {
+      "id": "454e7abd6c800eb7",
+      "category": "能源与航运",
+      "title": "Ko piedzīvojām 2026 . gadā – vai tikai ķibeles ar Trampu , Putinu un Hormuza šaurumu ?",
+      "url": "https://nra.lv/neatkariga/komentari/maris-krautmanis-3/537078-2026-gada-svarigakie-notikumi-pasaule.htm",
+      "source": "nra.lv",
+      "publishedAt": "2026-12-27T05:30:00Z",
+      "fetchedAt": "2026-12-27T05:55:03.555Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "Latvia"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502",
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://nra.lv/neatkariga/komentari/maris-krautmanis-3/537078-2026-gada-svarigakie-notikumi-pasaule.htm"
+    },
+    {
+      "id": "70efe6b530a4da43",
+      "category": "数字资产",
+      "title": "North Korean hackers used AI to steal $400M in crypto , WSJ reports",
+      "url": "http://www.jpost.com/international/article-919428",
+      "source": "jpost.com",
+      "publishedAt": "2026-12-27T05:30:00Z",
+      "fetchedAt": "2026-12-27T05:55:03.555Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "比特币",
+        "加密货币"
+      ],
+      "industries": [
+        "数字资产"
+      ],
+      "regions": [
+        "Israel"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "http://www.jpost.com/international/article-919428"
+    },
     {
       "id": "8d18bc1cf16c374e",
       "category": "金属与资源",
@@ -1497,203 +1691,6 @@
       "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://www.stock-world.de/gold-zinserhoehung-im-anmarsch/"
-    },
-    {
-      "id": "cbb8b0c2be4a2c87",
-      "category": "金属与资源",
-      "title": "Junge Kaiserin im goldenen Käfig : der zweite „ Sissi - Film - Bocholter Borkener Volksblatt",
-      "url": "https://www.bbv-net.de/dpa-infoline-zvr/junge-kaiserin-im-goldenen-kaefig-der-zweite-sissi-film-w1290111-6000684275/",
-      "source": "bbv-net.de",
-      "publishedAt": "2026-12-19T08:30:00Z",
-      "fetchedAt": "2026-12-20T01:07:38.886Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "Germany"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502",
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.bbv-net.de/dpa-infoline-zvr/junge-kaiserin-im-goldenen-kaefig-der-zweite-sissi-film-w1290111-6000684275/"
-    },
-    {
-      "id": "a209b86d866b06b1",
-      "category": "全球与地区",
-      "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
-      "url": "https://www.thereporterethiopia.com/54105/",
-      "source": "thereporterethiopia.com",
-      "publishedAt": "2026-12-19T08:30:00Z",
-      "fetchedAt": "2026-12-20T01:07:38.886Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "国际局势",
-        "地区动态"
-      ],
-      "industries": [
-        "能源",
-        "航运",
-        "军工"
-      ],
-      "regions": [
-        "Ethiopia"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.thereporterethiopia.com/54105/"
-    },
-    {
-      "id": "146809c58ff96bf0",
-      "category": "能源与航运",
-      "title": "7m households must act now for new £100 energy payment - it not always automatic",
-      "url": "https://www.mirror.co.uk/money/7m-households-must-act-now-37985123",
-      "source": "mirror.co.uk",
-      "publishedAt": "2026-12-19T08:30:00Z",
-      "fetchedAt": "2026-12-20T01:07:38.886Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "United Kingdom"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.mirror.co.uk/money/7m-households-must-act-now-37985123"
-    },
-    {
-      "id": "c3344d7f460d9282",
-      "category": "科技与产业",
-      "title": "First Hydrogen Secures Interest in RoboticsCo",
-      "url": "https://www.theobserver.ca/press-releases/newsfile/first-hydrogen-secures-interest-in-roboticsco/",
-      "source": "theobserver.ca",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-19T00:36:59.917Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "AI",
-        "半导体",
-        "机器人",
-        "创新药"
-      ],
-      "industries": [
-        "科技",
-        "医药"
-      ],
-      "regions": [
-        "Canada"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.theobserver.ca/press-releases/newsfile/first-hydrogen-secures-interest-in-roboticsco/"
-    },
-    {
-      "id": "ce91ca75cfe4c553",
-      "category": "能源与航运",
-      "title": "Ukraine : Attacks on Energy Infrastructure Threaten Essential Services",
-      "url": "http://www.philippinetimes.com/news/279508920/ukraine-attacks-on-energy-infrastructure-threaten-essential-services",
-      "source": "philippinetimes.com",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-19T00:36:59.917Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "Philippines"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502",
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "http://www.philippinetimes.com/news/279508920/ukraine-attacks-on-energy-infrastructure-threaten-essential-services"
-    },
-    {
-      "id": "183dc02bbd9329f9",
-      "category": "能源与航运",
-      "title": "रिलायंस , ONGC विदेश , रेप्सोल ने वेनेजुएला के साथ 7 . 5 अरब डॉलर का तेल समझौता किया - reliance ongc videsh repsol sign 7 5 billion oil deal with venezuela",
-      "url": "https://www.punjabkesari.in/business/news/reliance-ongc-videsh-repsol-sign-7-5-billion-oil-deal-with-venezuela-2410128",
-      "source": "punjabkesari.in",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "fetchedAt": "2026-12-19T00:36:59.917Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "India"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.punjabkesari.in/business/news/reliance-ongc-videsh-repsol-sign-7-5-billion-oil-deal-with-venezuela-2410128"
     }
   ]
 }
