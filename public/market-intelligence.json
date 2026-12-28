@@ -1,13 +1,11 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-28T11:44:33.342Z",
-  "newsUpdatedAt": "2026-12-27T22:55:43.899Z",
-  "assetsUpdatedAt": "2026-12-28T11:44:33.342Z",
+  "generatedAt": "2026-12-28T22:36:25.064Z",
+  "newsUpdatedAt": "2026-12-28T22:36:25.064Z",
+  "assetsUpdatedAt": "2026-12-28T22:36:25.064Z",
   "sourceStatus": {
-    "state": "REVIEW",
-    "errors": [
-      "GDELT：fetch failed"
-    ],
+    "state": "PASS",
+    "errors": [],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
       "腾讯财经全球行情",
@@ -63,10 +61,10 @@
     {
       "id": "usDJI",
       "name": "道琼斯",
-      "price": 50539.15,
-      "changePercent": 0.86,
+      "price": 50481.92,
+      "changePercent": -0.11,
       "unit": "USD",
-      "asOf": "2026-12-24T13:50:51-04:00",
+      "asOf": "2026-12-28T16:36:55-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -74,10 +72,10 @@
     {
       "id": "usIXIC",
       "name": "纳斯达克",
-      "price": 25187.15,
-      "changePercent": 0.63,
+      "price": 25090.63,
+      "changePercent": -0.38,
       "unit": "USD",
-      "asOf": "2026-12-24T14:15:59-04:00",
+      "asOf": "2026-12-28T17:15:59-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -85,10 +83,10 @@
     {
       "id": "usINX",
       "name": "标普500",
-      "price": 7430.93,
-      "changePercent": 0.71,
+      "price": 7418.97,
+      "changePercent": -0.16,
       "unit": "USD",
-      "asOf": "2026-12-24T13:41:06-04:00",
+      "asOf": "2026-12-28T16:36:52-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -96,10 +94,10 @@
     {
       "id": "hf_GC",
       "name": "纽约黄金",
-      "price": 3608.45,
-      "changePercent": -1.05,
+      "price": 3605.71,
+      "changePercent": -1.12,
       "unit": "USD",
-      "asOf": "2026-12-28T19:45:08-04:00",
+      "asOf": "2026-12-29T05:59:57-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -107,10 +105,10 @@
     {
       "id": "hf_CL",
       "name": "纽约原油",
-      "price": 81.32,
-      "changePercent": 0.48,
+      "price": 80.06,
+      "changePercent": -1.08,
       "unit": "USD",
-      "asOf": "2026-12-28T19:45:06-04:00",
+      "asOf": "2026-12-29T05:59:59-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -118,10 +116,10 @@
     {
       "id": "hf_HG",
       "name": "纽约铜",
-      "price": 547.75,
-      "changePercent": -0.65,
+      "price": 547.35,
+      "changePercent": -0.73,
       "unit": "USD",
-      "asOf": "2026-12-28T19:45:01-04:00",
+      "asOf": "2026-12-29T05:59:56-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -129,16 +127,147 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 48265,
-      "changePercent": -3.1131745619641493,
+      "price": 48503,
+      "changePercent": -1.9943670779959504,
       "unit": "USD",
-      "asOf": "2026-12-28T11:44:35.000Z",
+      "asOf": "2026-12-28T22:37:13.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "6a3cc34dc599bdb3",
+      "category": "科技与产业",
+      "title": "Emotiv and Donut Robotics to Debut Brain - Controlled Humanoid Robot at CES 2027",
+      "url": "https://www.prnewswire.com/news-releases/emotiv-and-donut-robotics-to-debut-brain-controlled-humanoid-robot-at-ces-2027-302975540.html",
+      "source": "prnewswire.com",
+      "publishedAt": "2026-12-28T22:15:00Z",
+      "fetchedAt": "2026-12-28T22:36:25.064Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "AI",
+        "半导体",
+        "机器人",
+        "创新药"
+      ],
+      "industries": [
+        "科技",
+        "医药"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.prnewswire.com/news-releases/emotiv-and-donut-robotics-to-debut-brain-controlled-humanoid-robot-at-ces-2027-302975540.html"
+    },
+    {
+      "id": "ee70a39a799bdeae",
+      "category": "金属与资源",
+      "title": "China meldet gewaltigen Goldfund : Lagerstätte siebenmal grer als gedacht",
+      "url": "https://www.berliner-zeitung.de:443/article/china-goldfund-xinjiang-27-tonnen-gold-lagerstaette-10741434",
+      "source": "berliner-zeitung.de",
+      "publishedAt": "2026-12-28T22:15:00Z",
+      "fetchedAt": "2026-12-28T22:36:25.064Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.berliner-zeitung.de:443/article/china-goldfund-xinjiang-27-tonnen-gold-lagerstaette-10741434"
+    },
+    {
+      "id": "a673e55f391231bf",
+      "category": "能源与航运",
+      "title": "Neuquén produce , Río Negro exporta : cuenta regresiva para llenar el oleoducto Vaca Muerta Oil Sur",
+      "url": "https://www.noticiasnet.com.ar/noticias/2026/12/28/242073-neuquen-produce-rio-negro-exporta-cuenta-regresiva-para-llenar-el-oleoducto-vaca-muerta-oil-sur",
+      "source": "noticiasnet.com.ar",
+      "publishedAt": "2026-12-28T22:15:00Z",
+      "fetchedAt": "2026-12-28T22:36:25.064Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "Argentina"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.noticiasnet.com.ar/noticias/2026/12/28/242073-neuquen-produce-rio-negro-exporta-cuenta-regresiva-para-llenar-el-oleoducto-vaca-muerta-oil-sur"
+    },
+    {
+      "id": "db96ce1a68e26c10",
+      "category": "科技与产业",
+      "title": "Can Artificial Intelligence Break The Encryption Protecting The Global Digital Economy ? - OpEd",
+      "url": "https://www.eurasiareview.com/28122026-can-artificial-intelligence-break-the-encryption-protecting-the-global-digital-economy-oped/",
+      "source": "eurasiareview.com",
+      "publishedAt": "2026-12-28T22:15:00Z",
+      "fetchedAt": "2026-12-28T22:36:25.064Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "AI",
+        "半导体",
+        "机器人",
+        "创新药"
+      ],
+      "industries": [
+        "科技",
+        "医药"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.eurasiareview.com/28122026-can-artificial-intelligence-break-the-encryption-protecting-the-global-digital-economy-oped/"
+    },
     {
       "id": "d311d3ec91d70e59",
       "category": "能源与航运",
@@ -1564,128 +1693,6 @@
       "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://www.aktuality.sk/clanok/rdOUf2u/nezname-strely-zasiahli-dve-lode-v-hormuzskom-prielive-na-palubach-vypukli-poziare/"
-    },
-    {
-      "id": "3237eb201e44e8ad",
-      "category": "全球与地区",
-      "title": "Jaipur centuries - old jewellery legacy shines globally as hopes of US tariff relief lift India gemstone export sector",
-      "url": "https://www.livemint.com/industry/manufacturing/jaipurs-centuries-old-jewellery-legacy-shines-globally-as-hopes-of-us-tariff-relief-lift-india-s-gemstone-export-sector-11797825440777.html",
-      "source": "livemint.com",
-      "publishedAt": "2026-12-21T06:15:00Z",
-      "fetchedAt": "2026-12-21T09:11:59.675Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "国际局势",
-        "地区动态"
-      ],
-      "industries": [
-        "能源",
-        "航运",
-        "军工"
-      ],
-      "regions": [
-        "India"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.livemint.com/industry/manufacturing/jaipurs-centuries-old-jewellery-legacy-shines-globally-as-hopes-of-us-tariff-relief-lift-india-s-gemstone-export-sector-11797825440777.html"
-    },
-    {
-      "id": "3166ea737c7d4dfa",
-      "category": "A股与政策",
-      "title": "Nikkei , Yen , Hang Seng : Asiens Börsen folgen Wall Street ins Plus – Zinssorgen bleiben",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-yen-hang-seng-asiens-boersen-folgen-wall-street-ins-plus-zinssorgen-bleiben/100279325.html",
-      "source": "handelsblatt.com",
-      "publishedAt": "2026-12-21T06:15:00Z",
-      "fetchedAt": "2026-12-21T09:11:59.675Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "A股",
-        "港股",
-        "政策"
-      ],
-      "industries": [
-        "A股",
-        "港股",
-        "中国经济"
-      ],
-      "regions": [
-        "Germany"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "可能改变市场风险偏好、资金成本或相关行业政策预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-yen-hang-seng-asiens-boersen-folgen-wall-street-ins-plus-zinssorgen-bleiben/100279325.html"
-    },
-    {
-      "id": "cd1214f06ba1caa5",
-      "category": "数字资产",
-      "title": "Digitalwährungen im Fokus : Bitcoin & Co . Kursbewegungen am Mittag",
-      "url": "https://www.finanzen.net/nachricht/devisen/digitalwaehrungen-im-fokus-so-bewegen-sich-bitcoin-co-am-sonntagmittag-16126404",
-      "source": "finanzen.net",
-      "publishedAt": "2026-12-20T12:15:00Z",
-      "fetchedAt": "2026-12-20T13:28:33.877Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "比特币",
-        "加密货币"
-      ],
-      "industries": [
-        "数字资产"
-      ],
-      "regions": [
-        "Germany"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.finanzen.net/nachricht/devisen/digitalwaehrungen-im-fokus-so-bewegen-sich-bitcoin-co-am-sonntagmittag-16126404"
-    },
-    {
-      "id": "edaa17b501573737",
-      "category": "金属与资源",
-      "title": "Dubai gold prices fall for second straight week , boosting jewellery and bullion sales",
-      "url": "https://www.emirates247.com/business/dubai-gold-prices-fall-for-second-straight-week-boosting-jewellery-and-bullion-sales/8999",
-      "source": "emirates247.com",
-      "publishedAt": "2026-12-20T12:15:00Z",
-      "fetchedAt": "2026-12-20T13:28:33.877Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "United Arab Emirates"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502",
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "偏负面",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.emirates247.com/business/dubai-gold-prices-fall-for-second-straight-week-boosting-jewellery-and-bullion-sales/8999"
     }
   ]
 }
