@@ -1,8 +1,8 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-30T17:43:10.526Z",
-  "newsUpdatedAt": "2026-12-30T17:43:10.526Z",
-  "assetsUpdatedAt": "2026-12-30T17:43:10.526Z",
+  "generatedAt": "2026-12-30T23:42:23.356Z",
+  "newsUpdatedAt": "2026-12-30T23:42:23.356Z",
+  "assetsUpdatedAt": "2026-12-30T23:42:23.356Z",
   "sourceStatus": {
     "state": "REVIEW",
     "errors": [
@@ -63,10 +63,10 @@
     {
       "id": "usDJI",
       "name": "道琼斯",
-      "price": 50069.01,
-      "changePercent": -0.77,
+      "price": 49962.51,
+      "changePercent": -0.98,
       "unit": "USD",
-      "asOf": "2026-12-30T12:44:00-04:00",
+      "asOf": "2026-12-30T16:32:20-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -74,10 +74,10 @@
     {
       "id": "usIXIC",
       "name": "纳斯达克",
-      "price": 24740.69,
-      "changePercent": -0.78,
+      "price": 24729.82,
+      "changePercent": -0.83,
       "unit": "USD",
-      "asOf": "2026-12-30T12:44:00-04:00",
+      "asOf": "2026-12-30T17:15:59-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -85,10 +85,10 @@
     {
       "id": "usINX",
       "name": "标普500",
-      "price": 7340.8,
-      "changePercent": -0.71,
+      "price": 7331.44,
+      "changePercent": -0.84,
       "unit": "USD",
-      "asOf": "2026-12-30T12:44:00-04:00",
+      "asOf": "2026-12-30T16:31:57-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -96,10 +96,10 @@
     {
       "id": "hf_GC",
       "name": "纽约黄金",
-      "price": 3526.9,
-      "changePercent": -1.05,
+      "price": 3532.37,
+      "changePercent": -0.03,
       "unit": "USD",
-      "asOf": "2026-12-31T01:43:55-04:00",
+      "asOf": "2026-12-31T07:42:55-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -107,10 +107,10 @@
     {
       "id": "hf_CL",
       "name": "纽约原油",
-      "price": 76.8,
-      "changePercent": -2.7,
+      "price": 77.34,
+      "changePercent": 1.28,
       "unit": "USD",
-      "asOf": "2026-12-31T01:44:02-04:00",
+      "asOf": "2026-12-31T07:42:41-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -118,10 +118,10 @@
     {
       "id": "hf_HG",
       "name": "纽约铜",
-      "price": 547.4,
-      "changePercent": 0.71,
+      "price": 550.44,
+      "changePercent": 0.45,
       "unit": "USD",
-      "asOf": "2026-12-31T01:44:00-04:00",
+      "asOf": "2026-12-31T07:43:02-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -129,16 +129,147 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 48572,
-      "changePercent": 1.0158068627146732,
+      "price": 49869,
+      "changePercent": 3.8254796194063627,
       "unit": "USD",
-      "asOf": "2026-12-30T17:43:52.000Z",
+      "asOf": "2026-12-30T23:43:11.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "4cba983a35faf713",
+      "category": "全球与地区",
+      "title": "Accra floods : Nana Akomea calls for sanctions against MMDCEs over building in waterways – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/30/accra-floods-nana-akomea-calls-for-sanctions-against-mmdces-over-building-in-waterways-3/",
+      "source": "ghanamma.com",
+      "publishedAt": "2026-12-30T23:15:00Z",
+      "fetchedAt": "2026-12-30T23:42:23.356Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "国际局势",
+        "地区动态"
+      ],
+      "industries": [
+        "能源",
+        "航运",
+        "军工"
+      ],
+      "regions": [
+        "Ghana"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "偏负面",
+      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.ghanamma.com/2026/12/30/accra-floods-nana-akomea-calls-for-sanctions-against-mmdces-over-building-in-waterways-3/"
+    },
+    {
+      "id": "8dc48717942df6ff",
+      "category": "金属与资源",
+      "title": "Osisko Gold Announces Resumption of MSC Construction Activities at the Cariboo Gold Project",
+      "url": "https://www.nugget.ca/press-releases/globe-newswire/osisko-gold-announces-resumption-of-msc-construction-activities-at-the-cariboo-gold-project/",
+      "source": "nugget.ca",
+      "publishedAt": "2026-12-30T23:15:00Z",
+      "fetchedAt": "2026-12-30T23:42:23.356Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.nugget.ca/press-releases/globe-newswire/osisko-gold-announces-resumption-of-msc-construction-activities-at-the-cariboo-gold-project/"
+    },
+    {
+      "id": "a47a6b215f0941b9",
+      "category": "能源与航运",
+      "title": "Venezuelan Businessman Arrested on Money Laundering Charges Tied to Maduro - Era Food Program and Oil Scheme",
+      "url": "http://www.venezuelastar.com/news/279534229/venezuelan-businessman-arrested-on-money-laundering-charges-tied-to-maduro-era-food-program-and-oil-scheme",
+      "source": "venezuelastar.com",
+      "publishedAt": "2026-12-30T23:15:00Z",
+      "fetchedAt": "2026-12-30T23:42:23.356Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "Venezuela"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "http://www.venezuelastar.com/news/279534229/venezuelan-businessman-arrested-on-money-laundering-charges-tied-to-maduro-era-food-program-and-oil-scheme"
+    },
+    {
+      "id": "285e457d86a31ac9",
+      "category": "能源与航运",
+      "title": "EU 、 1月から露産LNG全面禁輸 ガス代は年23万円に高騰の恐れ 試練の27年に",
+      "url": "https://www.sankei.com/article/20261231-WBK43BD2MBN3TNEHUOHSXH3SQI/",
+      "source": "sankei.com",
+      "publishedAt": "2026-12-30T23:15:00Z",
+      "fetchedAt": "2026-12-30T23:42:23.356Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "Japan"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.sankei.com/article/20261231-WBK43BD2MBN3TNEHUOHSXH3SQI/"
+    },
     {
       "id": "616283aecccff855",
       "category": "能源与航运",
@@ -1551,134 +1682,6 @@
       "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://www.biospectrumindia.com/views/17/29082/india-biotech-from-building-at-scale-to-owning-the-science.html"
-    },
-    {
-      "id": "6a937e0c755a68e9",
-      "category": "金属与资源",
-      "title": "Current price of silver as of Monday , Dec . 21 , 2026",
-      "url": "https://fortune.com/article/current-price-of-silver-12-21-2026/",
-      "source": "fortune.com",
-      "publishedAt": "2026-12-21T13:15:00Z",
-      "fetchedAt": "2026-12-21T19:08:13.758Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://fortune.com/article/current-price-of-silver-12-21-2026/"
-    },
-    {
-      "id": "d663ef6348d3000b",
-      "category": "金属与资源",
-      "title": "Andean Precious Metals Reports Updated Technical Studies for the Golden Queen Mine",
-      "url": "https://www.owensoundsuntimes.com/press-releases/business-wire/andean-precious-metals-reports-updated-technical-studies-for-the-golden-queen-mine/",
-      "source": "owensoundsuntimes.com",
-      "publishedAt": "2026-12-21T13:15:00Z",
-      "fetchedAt": "2026-12-21T19:08:13.758Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "Canada"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.owensoundsuntimes.com/press-releases/business-wire/andean-precious-metals-reports-updated-technical-studies-for-the-golden-queen-mine/"
-    },
-    {
-      "id": "fef8c8e0ff671a38",
-      "category": "数字资产",
-      "title": "Aktueller Marktbericht zu Bitcoinkurs , Etherkurs und Ripplekurs",
-      "url": "https://www.finanzen.ch/nachrichten/devisen/aktueller-marktbericht-zu-bitcoinkurs-etherkurs-und-ripplekurs-1036849037",
-      "source": "finanzen.ch",
-      "publishedAt": "2026-12-21T13:15:00Z",
-      "fetchedAt": "2026-12-21T19:08:13.758Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "比特币",
-        "加密货币"
-      ],
-      "industries": [
-        "数字资产"
-      ],
-      "regions": [
-        "Switzerland"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.finanzen.ch/nachrichten/devisen/aktueller-marktbericht-zu-bitcoinkurs-etherkurs-und-ripplekurs-1036849037"
-    },
-    {
-      "id": "47db76d2433d99a3",
-      "category": "金属与资源",
-      "title": "Eckenhagen : Goldene Hochzeit von Ulrike und Dieter Reuschler",
-      "url": "https://www.ksta.de:443/region/oberberg/eckenhagen-goldene-hochzeit-von-ulrike-und-dieter-reuschler-1445553",
-      "source": "ksta.de",
-      "publishedAt": "2026-12-21T13:15:00Z",
-      "fetchedAt": "2026-12-21T19:08:13.758Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "Germany"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.ksta.de:443/region/oberberg/eckenhagen-goldene-hochzeit-von-ulrike-und-dieter-reuschler-1445553"
     }
   ]
 }
