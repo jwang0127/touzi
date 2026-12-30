@@ -1,12 +1,12 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-29T21:16:29.768Z",
-  "newsUpdatedAt": "2026-12-28T22:36:25.064Z",
-  "assetsUpdatedAt": "2026-12-29T21:16:29.768Z",
+  "generatedAt": "2026-12-30T01:57:12.213Z",
+  "newsUpdatedAt": "2026-12-30T01:57:12.213Z",
+  "assetsUpdatedAt": "2026-12-30T01:57:12.213Z",
   "sourceStatus": {
     "state": "REVIEW",
     "errors": [
-      "GDELT：fetch failed"
+      "GDELT：HTTP 429"
     ],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
@@ -19,10 +19,10 @@
     {
       "id": "sh000001",
       "name": "上证指数",
-      "price": 3562.5,
-      "changePercent": 0.25,
+      "price": 3563.27,
+      "changePercent": 0.02,
       "unit": "CNY",
-      "asOf": "2026-12-29T16:14:27+08:00",
+      "asOf": "2026-12-30T09:58:36+08:00",
       "source": "腾讯财经A股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -30,10 +30,10 @@
     {
       "id": "sz399001",
       "name": "深证成指",
-      "price": 10317.81,
-      "changePercent": 0.42,
+      "price": 10265.93,
+      "changePercent": -0.5,
       "unit": "CNY",
-      "asOf": "2026-12-29T16:14:21+08:00",
+      "asOf": "2026-12-30T09:58:33+08:00",
       "source": "腾讯财经A股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -41,10 +41,10 @@
     {
       "id": "hkHSI",
       "name": "恒生指数",
-      "price": 22496.09,
-      "changePercent": 0.5,
+      "price": 22582.34,
+      "changePercent": 0.38,
       "unit": "HKD",
-      "asOf": "2026-12-29T18:31:05+08:00",
+      "asOf": "2026-12-30T09:43:30+08:00",
       "source": "腾讯财经港股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -52,10 +52,10 @@
     {
       "id": "hkHSCEI",
       "name": "恒生国企指数",
-      "price": 7646.54,
-      "changePercent": 0.48,
+      "price": 7679.95,
+      "changePercent": 0.44,
       "unit": "HKD",
-      "asOf": "2026-12-29T16:08:28+08:00",
+      "asOf": "2026-12-30T09:43:30+08:00",
       "source": "腾讯财经港股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -66,7 +66,7 @@
       "price": 50455.94,
       "changePercent": -0.05,
       "unit": "USD",
-      "asOf": "2026-12-29T16:17:00-04:00",
+      "asOf": "2026-12-29T16:37:02-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -77,7 +77,7 @@
       "price": 24936.33,
       "changePercent": -0.61,
       "unit": "USD",
-      "asOf": "2026-12-29T16:17:00-04:00",
+      "asOf": "2026-12-29T17:15:59-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -88,7 +88,7 @@
       "price": 7393.4,
       "changePercent": -0.34,
       "unit": "USD",
-      "asOf": "2026-12-29T16:17:00-04:00",
+      "asOf": "2026-12-29T16:36:57-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -96,10 +96,10 @@
     {
       "id": "hf_GC",
       "name": "纽约黄金",
-      "price": 3552.87,
-      "changePercent": -1.39,
+      "price": 3564.45,
+      "changePercent": 0.01,
       "unit": "USD",
-      "asOf": "2026-12-30T05:17:01-04:00",
+      "asOf": "2026-12-30T09:57:58-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -107,10 +107,10 @@
     {
       "id": "hf_CL",
       "name": "纽约原油",
-      "price": 78.73,
-      "changePercent": -1.45,
+      "price": 78.44,
+      "changePercent": -0.61,
       "unit": "USD",
-      "asOf": "2026-12-30T05:16:50-04:00",
+      "asOf": "2026-12-30T09:57:21-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -118,10 +118,10 @@
     {
       "id": "hf_HG",
       "name": "纽约铜",
-      "price": 543.47,
-      "changePercent": -0.34,
+      "price": 545.16,
+      "changePercent": 0.3,
       "unit": "USD",
-      "asOf": "2026-12-30T05:16:57-04:00",
+      "asOf": "2026-12-30T09:57:45-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -129,16 +129,44 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 48005,
-      "changePercent": -1.496202684964108,
+      "price": 48201,
+      "changePercent": -1.640040896879562,
       "unit": "USD",
-      "asOf": "2026-12-29T21:16:39.000Z",
+      "asOf": "2026-12-30T01:57:45.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "cb7c3267348885bd",
+      "category": "全球与地区",
+      "title": "Three border flashpoints that could fuel conflict in 2027 | Moree Champion",
+      "url": "https://www.moreechampion.com.au/story/9415138/three-border-flashpoints-that-could-fuel-conflict-in-2027/",
+      "source": "moreechampion.com.au",
+      "publishedAt": "2026-12-30T01:30:00Z",
+      "fetchedAt": "2026-12-30T01:57:12.213Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "国际局势",
+        "地区动态"
+      ],
+      "industries": [
+        "能源",
+        "航运",
+        "军工"
+      ],
+      "regions": [
+        "Australia"
+      ],
+      "relatedCodes": [],
+      "impact": "偏负面",
+      "whyItMatters": "先观察能源、航运、汇率与避险资产，再判断是否传导到A股。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.moreechampion.com.au/story/9415138/three-border-flashpoints-that-could-fuel-conflict-in-2027/"
+    },
     {
       "id": "6a3cc34dc599bdb3",
       "category": "科技与产业",
@@ -1662,39 +1690,6 @@
       "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-21-dec-retail-rate-city-chennai-mumbai-delhi-bangalore-coimbatore-kolkata-11797825411206.html"
-    },
-    {
-      "id": "509c64c8e3c4eef8",
-      "category": "能源与航运",
-      "title": "Neznáme strely zasiahli dve lode v Hormuzskom prielive , na palubách vypukli požiare",
-      "url": "https://www.aktuality.sk/clanok/rdOUf2u/nezname-strely-zasiahli-dve-lode-v-hormuzskom-prielive-na-palubach-vypukli-poziare/",
-      "source": "aktuality.sk",
-      "publishedAt": "2026-12-21T06:15:00Z",
-      "fetchedAt": "2026-12-21T09:11:59.675Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "Slovak Republic"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.aktuality.sk/clanok/rdOUf2u/nezname-strely-zasiahli-dve-lode-v-hormuzskom-prielive-na-palubach-vypukli-poziare/"
     }
   ]
 }
