@@ -1,11 +1,13 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2026-12-30T09:27:02.888Z",
-  "newsUpdatedAt": "2026-12-30T09:27:02.888Z",
-  "assetsUpdatedAt": "2026-12-30T09:27:02.888Z",
+  "generatedAt": "2026-12-30T17:43:10.526Z",
+  "newsUpdatedAt": "2026-12-30T17:43:10.526Z",
+  "assetsUpdatedAt": "2026-12-30T17:43:10.526Z",
   "sourceStatus": {
-    "state": "PASS",
-    "errors": [],
+    "state": "REVIEW",
+    "errors": [
+      "GDELT：HTTP 429"
+    ],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
       "腾讯财经全球行情",
@@ -42,7 +44,7 @@
       "price": 22723.81,
       "changePercent": 1.01,
       "unit": "HKD",
-      "asOf": "2026-12-30T17:11:47+08:00",
+      "asOf": "2026-12-30T18:31:47+08:00",
       "source": "腾讯财经港股指数",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -61,10 +63,10 @@
     {
       "id": "usDJI",
       "name": "道琼斯",
-      "price": 50455.94,
-      "changePercent": -0.05,
+      "price": 50069.01,
+      "changePercent": -0.77,
       "unit": "USD",
-      "asOf": "2026-12-29T16:37:02-04:00",
+      "asOf": "2026-12-30T12:44:00-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -72,10 +74,10 @@
     {
       "id": "usIXIC",
       "name": "纳斯达克",
-      "price": 24936.33,
-      "changePercent": -0.61,
+      "price": 24740.69,
+      "changePercent": -0.78,
       "unit": "USD",
-      "asOf": "2026-12-29T17:15:59-04:00",
+      "asOf": "2026-12-30T12:44:00-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -83,10 +85,10 @@
     {
       "id": "usINX",
       "name": "标普500",
-      "price": 7393.4,
-      "changePercent": -0.34,
+      "price": 7340.8,
+      "changePercent": -0.71,
       "unit": "USD",
-      "asOf": "2026-12-29T16:36:57-04:00",
+      "asOf": "2026-12-30T12:44:00-04:00",
       "source": "腾讯财经全球行情",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -94,10 +96,10 @@
     {
       "id": "hf_GC",
       "name": "纽约黄金",
-      "price": 3558.66,
-      "changePercent": -0.16,
+      "price": 3526.9,
+      "changePercent": -1.05,
       "unit": "USD",
-      "asOf": "2026-12-30T17:27:00-04:00",
+      "asOf": "2026-12-31T01:43:55-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -105,10 +107,10 @@
     {
       "id": "hf_CL",
       "name": "纽约原油",
-      "price": 77.84,
-      "changePercent": -1.38,
+      "price": 76.8,
+      "changePercent": -2.7,
       "unit": "USD",
-      "asOf": "2026-12-30T17:27:04-04:00",
+      "asOf": "2026-12-31T01:44:02-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -116,10 +118,10 @@
     {
       "id": "hf_HG",
       "name": "纽约铜",
-      "price": 550.89,
-      "changePercent": 1.35,
+      "price": 547.4,
+      "changePercent": 0.71,
       "unit": "USD",
-      "asOf": "2026-12-30T17:27:00-04:00",
+      "asOf": "2026-12-31T01:44:00-04:00",
       "source": "腾讯财经国际期货",
       "provenanceUrl": "https://qt.gtimg.cn/",
       "evidence": "FACT"
@@ -127,16 +129,217 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 48624,
-      "changePercent": -0.2433774028274311,
+      "price": 48572,
+      "changePercent": 1.0158068627146732,
       "unit": "USD",
-      "asOf": "2026-12-30T09:27:19.000Z",
+      "asOf": "2026-12-30T17:43:52.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
     }
   ],
   "news": [
+    {
+      "id": "616283aecccff855",
+      "category": "能源与航运",
+      "title": "How Battery Energy Storage Supports Weak Grid and Remote Power Networks",
+      "url": "https://pctechmag.com/2026/12/how-battery-energy-storage-supports-weak-grid-and-remote-power-networks/",
+      "source": "pctechmag.com",
+      "publishedAt": "2026-12-30T17:15:00Z",
+      "fetchedAt": "2026-12-30T17:43:10.526Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "原油",
+        "能源",
+        "航运"
+      ],
+      "industries": [
+        "石油石化",
+        "煤炭",
+        "航运"
+      ],
+      "regions": [
+        "Uganda"
+      ],
+      "relatedCodes": [
+        "600028",
+        "601088",
+        "601857"
+      ],
+      "impact": "偏正面",
+      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://pctechmag.com/2026/12/how-battery-energy-storage-supports-weak-grid-and-remote-power-networks/"
+    },
+    {
+      "id": "cd9e44cbc9738da5",
+      "category": "金属与资源",
+      "title": "Essex Osea Leisure Park awarded VisitEngland Gold award | Harwich and Manningtree Standard",
+      "url": "https://www.harwichandmanningtreestandard.co.uk/news/26854756.essex-osea-leisure-park-awarded-visitengland-gold-award/",
+      "source": "harwichandmanningtreestandard.co.uk",
+      "publishedAt": "2026-12-30T17:15:00Z",
+      "fetchedAt": "2026-12-30T17:43:10.526Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "United Kingdom"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.harwichandmanningtreestandard.co.uk/news/26854756.essex-osea-leisure-park-awarded-visitengland-gold-award/"
+    },
+    {
+      "id": "76fdb3bdeabedad4",
+      "category": "金属与资源",
+      "title": "Knorr serves up good food , great flavour at Adekunle Gold The Greatest Showman",
+      "url": "https://dailypost.ng/2026/12/30/knorr-serves-up-good-food-great-flavour-at-adekunle-golds-the-greatest-showman/",
+      "source": "dailypost.ng",
+      "publishedAt": "2026-12-30T17:15:00Z",
+      "fetchedAt": "2026-12-30T17:43:10.526Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Nigeria"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://dailypost.ng/2026/12/30/knorr-serves-up-good-food-great-flavour-at-adekunle-golds-the-greatest-showman/"
+    },
+    {
+      "id": "6d6aa8beeb10faa5",
+      "category": "金属与资源",
+      "title": "Gold price nears one - month low as dollar firms ahead of Fed minutes",
+      "url": "https://www.mining.com/web/gold-price-nears-one-month-low-as-dollar-firms-ahead-of-fed-minutes/",
+      "source": "mining.com",
+      "publishedAt": "2026-12-30T17:15:00Z",
+      "fetchedAt": "2026-12-30T17:43:10.526Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.mining.com/web/gold-price-nears-one-month-low-as-dollar-firms-ahead-of-fed-minutes/"
+    },
+    {
+      "id": "64bb4b80a0346186",
+      "category": "金属与资源",
+      "title": "Codelco latest output drop puts reduced copper target in doubt",
+      "url": "https://www.mining.com/web/codelcos-latest-output-drop-puts-reduced-copper-target-in-doubt/",
+      "source": "mining.com",
+      "publishedAt": "2026-12-30T17:15:00Z",
+      "fetchedAt": "2026-12-30T17:43:10.526Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "黄金",
+        "白银",
+        "铜",
+        "稀土"
+      ],
+      "industries": [
+        "贵金属",
+        "工业金属",
+        "有色"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "relatedCodes": [
+        "600547",
+        "601899",
+        "000975"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.mining.com/web/codelcos-latest-output-drop-puts-reduced-copper-target-in-doubt/"
+    },
+    {
+      "id": "d2fde0b0a6b179ce",
+      "category": "科技与产业",
+      "title": "Humanoide Roboter und KI : Werden wir demnächst alle arbeitslos ?",
+      "url": "https://www.mdr.de/wissen/naturwissenschaften-technik/40c3-2026-chaos-communication-congress-,humanoide-roboter-hype-realitaet-100.html",
+      "source": "mdr.de",
+      "publishedAt": "2026-12-30T17:15:00Z",
+      "fetchedAt": "2026-12-30T17:43:10.526Z",
+      "evidence": "FACT",
+      "analysisEvidence": "INFERENCE",
+      "topics": [
+        "AI",
+        "半导体",
+        "机器人",
+        "创新药"
+      ],
+      "industries": [
+        "科技",
+        "医药"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "relatedCodes": [
+        "300308",
+        "300502"
+      ],
+      "impact": "待观察",
+      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
+      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
+      "provenanceUrl": "https://www.mdr.de/wissen/naturwissenschaften-technik/40c3-2026-chaos-communication-congress-,humanoide-roboter-hype-realitaet-100.html"
+    },
     {
       "id": "f21dbd213edb773d",
       "category": "数字资产",
@@ -1476,192 +1679,6 @@
       "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
       "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
       "provenanceUrl": "https://www.ksta.de:443/region/oberberg/eckenhagen-goldene-hochzeit-von-ulrike-und-dieter-reuschler-1445553"
-    },
-    {
-      "id": "ae5577aa23cf1354",
-      "category": "金属与资源",
-      "title": "German Village cafe intruder arrested for copper theft - WHIO TV 7 and WHIO Radio",
-      "url": "https://www.whio.com/news/local/35-year-old-man-accused-breaking-entering-is-charged/RJKV6NB3RVA65O35T3UI3MDGYI/",
-      "source": "whio.com",
-      "publishedAt": "2026-12-21T13:15:00Z",
-      "fetchedAt": "2026-12-21T19:08:13.758Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "黄金",
-        "白银",
-        "铜",
-        "稀土"
-      ],
-      "industries": [
-        "贵金属",
-        "工业金属",
-        "有色"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "600547",
-        "601899",
-        "000975"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "金属价格会影响矿业利润、制造成本及新能源产业链估值。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.whio.com/news/local/35-year-old-man-accused-breaking-entering-is-charged/RJKV6NB3RVA65O35T3UI3MDGYI/"
-    },
-    {
-      "id": "f65e2a1922672741",
-      "category": "数字资产",
-      "title": "Bitcoin Slips Below $46K After $902M in Weekly ETF Outflows",
-      "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
-      "source": "cointelegraph.com",
-      "publishedAt": "2026-12-21T13:15:00Z",
-      "fetchedAt": "2026-12-21T19:08:13.758Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "比特币",
-        "加密货币"
-      ],
-      "industries": [
-        "数字资产"
-      ],
-      "regions": [
-        "China"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows"
-    },
-    {
-      "id": "4e249b8bcd156c5f",
-      "category": "数字资产",
-      "title": "Hong Kong Tells Crypto Brokers to Halt Withdrawals Without Safeguards",
-      "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
-      "source": "cointelegraph.com",
-      "publishedAt": "2026-12-21T13:15:00Z",
-      "fetchedAt": "2026-12-21T19:08:13.758Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "比特币",
-        "加密货币"
-      ],
-      "industries": [
-        "数字资产"
-      ],
-      "regions": [
-        "China"
-      ],
-      "relatedCodes": [],
-      "impact": "待观察",
-      "whyItMatters": "主要反映全球流动性、风险偏好与监管变化，不直接等同A股信号。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards"
-    },
-    {
-      "id": "892ece77847a5a32",
-      "category": "能源与航运",
-      "title": "Current price of oil as of Dec . 21 , 2026",
-      "url": "https://fortune.com/article/price-of-oil-12-21-2026/",
-      "source": "fortune.com",
-      "publishedAt": "2026-12-21T13:15:00Z",
-      "fetchedAt": "2026-12-21T19:08:13.758Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "relatedCodes": [
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://fortune.com/article/price-of-oil-12-21-2026/"
-    },
-    {
-      "id": "b063cc9c2b1a376c",
-      "category": "科技与产业",
-      "title": "LG reportedly turns to AI and humanoid robots as Chinese rivals pressure appliance business",
-      "url": "https://www.digitimes.com/news/a20261221VL209/lg-business-robot-nvidia-lg-electronics.html",
-      "source": "digitimes.com",
-      "publishedAt": "2026-12-21T06:15:00Z",
-      "fetchedAt": "2026-12-21T09:11:59.675Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "AI",
-        "半导体",
-        "机器人",
-        "创新药"
-      ],
-      "industries": [
-        "科技",
-        "医药"
-      ],
-      "regions": [
-        "China"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "需确认事件能否转化为订单、资本开支或盈利，而非只看概念热度。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "https://www.digitimes.com/news/a20261221VL209/lg-business-robot-nvidia-lg-electronics.html"
-    },
-    {
-      "id": "f1250714b74ad829",
-      "category": "能源与航运",
-      "title": "Two oil tankers catch fire after hitting sea mines in Strait of Hormuz : Report",
-      "url": "http://www.azerbaijannews.net/news/279515784/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report",
-      "source": "azerbaijannews.net",
-      "publishedAt": "2026-12-21T06:15:00Z",
-      "fetchedAt": "2026-12-21T09:11:59.675Z",
-      "evidence": "FACT",
-      "analysisEvidence": "INFERENCE",
-      "topics": [
-        "原油",
-        "能源",
-        "航运"
-      ],
-      "industries": [
-        "石油石化",
-        "煤炭",
-        "航运"
-      ],
-      "regions": [
-        "Azerbaijan"
-      ],
-      "relatedCodes": [
-        "300308",
-        "300502",
-        "600028",
-        "601088",
-        "601857"
-      ],
-      "impact": "待观察",
-      "whyItMatters": "油气价格和运输约束可能改变上游利润、制造成本与通胀预期。",
-      "nextCheck": "核对后续价格反应、官方文件或公司公告；没有二次证据时不改变评级。",
-      "provenanceUrl": "http://www.azerbaijannews.net/news/279515784/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report"
     }
   ]
 }
