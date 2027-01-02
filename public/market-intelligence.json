@@ -1,12 +1,12 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2027-01-01T19:57:23.131Z",
+  "generatedAt": "2027-01-02T01:14:09.722Z",
   "newsUpdatedAt": "2027-01-01T02:48:11.052Z",
-  "assetsUpdatedAt": "2027-01-01T19:57:23.131Z",
+  "assetsUpdatedAt": "2027-01-02T01:14:09.722Z",
   "sourceStatus": {
     "state": "REVIEW",
     "errors": [
-      "GDELT：HTTP 429"
+      "GDELT：fetch failed"
     ],
     "newsProvider": "GDELT DOC 2.0（单次查询 + 本地相关性复核）",
     "assetProviders": [
@@ -129,10 +129,10 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 49043,
-      "changePercent": -0.49833593695422,
+      "price": 46966,
+      "changePercent": -4.496031527475427,
       "unit": "USD",
-      "asOf": "2027-01-01T19:57:47.000Z",
+      "asOf": "2027-01-02T01:14:17.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
