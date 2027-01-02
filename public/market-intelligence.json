@@ -1,8 +1,8 @@
 {
   "schemaVersion": "market-intelligence.v1",
-  "generatedAt": "2027-01-02T07:51:01.981Z",
+  "generatedAt": "2027-01-02T15:25:28.713Z",
   "newsUpdatedAt": "2027-01-01T02:48:11.052Z",
-  "assetsUpdatedAt": "2027-01-02T07:51:01.981Z",
+  "assetsUpdatedAt": "2027-01-02T15:25:28.713Z",
   "sourceStatus": {
     "state": "REVIEW",
     "errors": [
@@ -129,10 +129,10 @@
     {
       "id": "bitcoin",
       "name": "比特币",
-      "price": 46793,
-      "changePercent": -5.144484444765006,
+      "price": 46791,
+      "changePercent": -4.541859832139497,
       "unit": "USD",
-      "asOf": "2027-01-02T07:51:11.000Z",
+      "asOf": "2027-01-02T14:35:54.000Z",
       "source": "CoinGecko",
       "provenanceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "evidence": "FACT"
